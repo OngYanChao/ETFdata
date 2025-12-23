@@ -1,0 +1,2 @@
+/Users/bencharoenwong/Library/CloudStorage/Dropbox/China-MF_salary_cap/git_ben/pull_us_etf_holdings_optimized.py:105: FutureWarning: 'M' is deprecated and will be removed in a future version, please use 'ME' instead.
+  date_range = pd.date_range(start='2024-12-31', periods=3, freq='M')

@@ -1,0 +1,94 @@
+
+################################################################################
+# Two-Tier ISIN Mapping System
+################################################################################
+
+Loading LSEG ETFBASE data...
+Active ETFs: 15,802
+Loaded discovered mappings: 12 reliable regions
+
+Reliable Tier 1 mappings:
+region working_suffix  success_rate
+    US         (none)         100.0
+    AU            .AX         100.0
+    BE            .BR         100.0
+    CA            .TO         100.0
+    CH             .S         100.0
+    DE            .DE         100.0
+    FR            .PA         100.0
+    GB             .L          80.0
+    GR            .AT         100.0
+    IS         (none)         100.0
+    VN            .HM         100.0
+    ZA             .J         100.0
+
+Opening LSEG session...
+✅ Session: workspace
+
+================================================================================
+Auto-confirmed: Processing 15,802 ETFs
+================================================================================
+
+================================================================================
+Processing ETFs...
+================================================================================
+  Processed 100 / 15,802 ETFs (T1: 45, T2: 33, Failed: 12)  Processed 200 / 15,802 ETFs (T1: 106, T2: 50, Failed: 18)  Processed 300 / 15,802 ETFs (T1: 132, T2: 70, Failed: 61)  Processed 400 / 15,802 ETFs (T1: 213, T2: 74, Failed: 65)  Processed 500 / 15,802 ETFs (T1: 295, T2: 80, Failed: 66)  Processed 600 / 15,802 ETFs (T1: 370, T2: 85, Failed: 73)  Processed 700 / 15,802 ETFs (T1: 452, T2: 91, Failed: 73)  Processed 900 / 15,802 ETFs (T1: 548, T2: 104, Failed: 78)  Processed 1,000 / 15,802 ETFs (T1: 614, T2: 116, Failed: 91)  Processed 1,100 / 15,802 ETFs (T1: 652, T2: 132, Failed: 127)  Processed 1,200 / 15,802 ETFs (T1: 652, T2: 132, Failed: 225)  Processed 1,300 / 15,802 ETFs (T1: 652, T2: 132, Failed: 322)  Processed 1,400 / 15,802 ETFs (T1: 652, T2: 132, Failed: 418)  Processed 1,500 / 15,802 ETFs (T1: 652, T2: 132, Failed: 515)  Processed 1,600 / 15,802 ETFs (T1: 652, T2: 132, Failed: 589)  Processed 1,700 / 15,802 ETFs (T1: 652, T2: 132, Failed: 678)  Processed 1,800 / 15,802 ETFs (T1: 652, T2: 132, Failed: 768)  Processed 1,900 / 15,802 ETFs (T1: 652, T2: 132, Failed: 838)  Processed 2,000 / 15,802 ETFs (T1: 652, T2: 132, Failed: 920)  Processed 2,100 / 15,802 ETFs (T1: 652, T2: 132, Failed: 1009)  Processed 2,300 / 15,802 ETFs (T1: 652, T2: 132, Failed: 1156)  Processed 2,500 / 15,802 ETFs (T1: 652, T2: 132, Failed: 1297)  Processed 2,700 / 15,802 ETFs (T1: 652, T2: 132, Failed: 1438)  Processed 2,800 / 15,802 ETFs (T1: 652, T2: 132, Failed: 1530)  Processed 2,900 / 15,802 ETFs (T1: 652, T2: 132, Failed: 1618)  Processed 3,000 / 15,802 ETFs (T1: 652, T2: 132, Failed: 1702)  Processed 3,100 / 15,802 ETFs (T1: 652, T2: 132, Failed: 1778)  Processed 3,200 / 15,802 ETFs (T1: 652, T2: 132, Failed: 1845)  Processed 3,300 / 15,802 ETFs (T1: 652, T2: 132, Failed: 1932)  Processed 3,500 / 15,802 ETFs (T1: 652, T2: 132, Failed: 2103)  Processed 3,600 / 15,802 ETFs (T1: 652, T2: 132, Failed: 2195)  Processed 3,700 / 15,802 ETFs (T1: 652, T2: 132, Failed: 2285)  Processed 3,800 / 15,802 ETFs (T1: 652, T2: 132, Failed: 2381)  Processed 3,900 / 15,802 ETFs (T1: 652, T2: 132, Failed: 2474)  Processed 4,000 / 15,802 ETFs (T1: 652, T2: 132, Failed: 2554)  Processed 4,100 / 15,802 ETFs (T1: 652, T2: 132, Failed: 2634)  Processed 4,400 / 15,802 ETFs (T1: 652, T2: 132, Failed: 2799)  Processed 4,500 / 15,802 ETFs (T1: 652, T2: 132, Failed: 2868)  Processed 4,600 / 15,802 ETFs (T1: 652, T2: 132, Failed: 2927)  Processed 4,700 / 15,802 ETFs (T1: 652, T2: 132, Failed: 2998)  Processed 4,800 / 15,802 ETFs (T1: 652, T2: 132, Failed: 3085)  Processed 4,900 / 15,802 ETFs (T1: 652, T2: 132, Failed: 3184)  Processed 5,000 / 15,802 ETFs (T1: 652, T2: 132, Failed: 3272)  Processed 5,100 / 15,802 ETFs (T1: 652, T2: 132, Failed: 3353)  Processed 5,200 / 15,802 ETFs (T1: 652, T2: 132, Failed: 3446)  Processed 5,300 / 15,802 ETFs (T1: 652, T2: 132, Failed: 3539)  Processed 5,400 / 15,802 ETFs (T1: 652, T2: 132, Failed: 3637)  Processed 5,500 / 15,802 ETFs (T1: 652, T2: 132, Failed: 3725)  Processed 5,600 / 15,802 ETFs (T1: 652, T2: 132, Failed: 3817)  Processed 5,700 / 15,802 ETFs (T1: 652, T2: 132, Failed: 3910)  Processed 5,800 / 15,802 ETFs (T1: 652, T2: 132, Failed: 3999)  Processed 5,900 / 15,802 ETFs (T1: 652, T2: 132, Failed: 4094)  Processed 6,000 / 15,802 ETFs (T1: 652, T2: 132, Failed: 4187)  Processed 6,100 / 15,802 ETFs (T1: 652, T2: 132, Failed: 4282)  Processed 6,200 / 15,802 ETFs (T1: 652, T2: 132, Failed: 4373)  Processed 6,300 / 15,802 ETFs (T1: 652, T2: 132, Failed: 4457)  Processed 6,700 / 15,802 ETFs (T1: 652, T2: 132, Failed: 4549)  Processed 6,800 / 15,802 ETFs (T1: 652, T2: 132, Failed: 4632)  Processed 7,000 / 15,802 ETFs (T1: 652, T2: 132, Failed: 4777)  Processed 7,100 / 15,802 ETFs (T1: 652, T2: 132, Failed: 4830)  Processed 7,200 / 15,802 ETFs (T1: 652, T2: 132, Failed: 4901)  Processed 7,300 / 15,802 ETFs (T1: 652, T2: 132, Failed: 4984)  Processed 7,700 / 15,802 ETFs (T1: 652, T2: 132, Failed: 5224)  Processed 8,200 / 15,802 ETFs (T1: 652, T2: 132, Failed: 5543)  Processed 8,700 / 15,802 ETFs (T1: 652, T2: 132, Failed: 5883)  Processed 8,800 / 15,802 ETFs (T1: 652, T2: 132, Failed: 5958)  Processed 9,000 / 15,802 ETFs (T1: 652, T2: 132, Failed: 6142)  Processed 9,100 / 15,802 ETFs (T1: 652, T2: 132, Failed: 6225)  Processed 9,200 / 15,802 ETFs (T1: 652, T2: 132, Failed: 6298)  Processed 9,400 / 15,802 ETFs (T1: 652, T2: 132, Failed: 6449)  Processed 9,500 / 15,802 ETFs (T1: 652, T2: 132, Failed: 6536)  Processed 9,600 / 15,802 ETFs (T1: 652, T2: 132, Failed: 6624)  Processed 9,800 / 15,802 ETFs (T1: 652, T2: 132, Failed: 6803)  Processed 9,900 / 15,802 ETFs (T1: 652, T2: 132, Failed: 6887)  Processed 10,000 / 15,802 ETFs (T1: 652, T2: 132, Failed: 6940)  Processed 10,100 / 15,802 ETFs (T1: 652, T2: 132, Failed: 6985)  Processed 10,200 / 15,802 ETFs (T1: 652, T2: 132, Failed: 7055)  Processed 10,500 / 15,802 ETFs (T1: 652, T2: 132, Failed: 7231)  Processed 10,600 / 15,802 ETFs (T1: 652, T2: 132, Failed: 7315)  Processed 10,900 / 15,802 ETFs (T1: 652, T2: 132, Failed: 7561)  Processed 11,000 / 15,802 ETFs (T1: 652, T2: 132, Failed: 7643)  Processed 11,100 / 15,802 ETFs (T1: 652, T2: 132, Failed: 7731)  Processed 11,200 / 15,802 ETFs (T1: 652, T2: 132, Failed: 7821)  Processed 11,300 / 15,802 ETFs (T1: 652, T2: 132, Failed: 7911)  Processed 11,400 / 15,802 ETFs (T1: 652, T2: 132, Failed: 7969)  Processed 11,500 / 15,802 ETFs (T1: 652, T2: 132, Failed: 8029)  Processed 11,600 / 15,802 ETFs (T1: 652, T2: 132, Failed: 8104)  Processed 11,800 / 15,802 ETFs (T1: 652, T2: 132, Failed: 8258)  Processed 12,000 / 15,802 ETFs (T1: 652, T2: 132, Failed: 8383)  Processed 12,100 / 15,802 ETFs (T1: 652, T2: 132, Failed: 8465)  Processed 12,200 / 15,802 ETFs (T1: 652, T2: 132, Failed: 8535)  Processed 12,300 / 15,802 ETFs (T1: 652, T2: 132, Failed: 8599)  Processed 12,500 / 15,802 ETFs (T1: 652, T2: 132, Failed: 8717)  Processed 12,700 / 15,802 ETFs (T1: 652, T2: 132, Failed: 8796)  Processed 12,800 / 15,802 ETFs (T1: 652, T2: 132, Failed: 8870)  Processed 12,900 / 15,802 ETFs (T1: 652, T2: 132, Failed: 8941)  Processed 13,100 / 15,802 ETFs (T1: 652, T2: 132, Failed: 9093)  Processed 13,200 / 15,802 ETFs (T1: 652, T2: 132, Failed: 9176)  Processed 13,300 / 15,802 ETFs (T1: 652, T2: 132, Failed: 9246)  Processed 13,500 / 15,802 ETFs (T1: 652, T2: 132, Failed: 9400)  Processed 13,700 / 15,802 ETFs (T1: 652, T2: 132, Failed: 9453)  Processed 13,800 / 15,802 ETFs (T1: 652, T2: 132, Failed: 9525)  Processed 13,900 / 15,802 ETFs (T1: 652, T2: 132, Failed: 9613)  Processed 14,000 / 15,802 ETFs (T1: 652, T2: 132, Failed: 9712)  Processed 14,100 / 15,802 ETFs (T1: 652, T2: 132, Failed: 9806)  Processed 14,300 / 15,802 ETFs (T1: 652, T2: 132, Failed: 9976)  Processed 14,400 / 15,802 ETFs (T1: 652, T2: 132, Failed: 10047)  Processed 14,500 / 15,802 ETFs (T1: 652, T2: 132, Failed: 10132)  Processed 14,600 / 15,802 ETFs (T1: 652, T2: 132, Failed: 10224)  Processed 14,700 / 15,802 ETFs (T1: 652, T2: 132, Failed: 10312)  Processed 14,800 / 15,802 ETFs (T1: 652, T2: 132, Failed: 10393)  Processed 15,200 / 15,802 ETFs (T1: 652, T2: 132, Failed: 10703)  Processed 15,300 / 15,802 ETFs (T1: 652, T2: 132, Failed: 10784)  Processed 15,400 / 15,802 ETFs (T1: 652, T2: 132, Failed: 10858)  Processed 15,500 / 15,802 ETFs (T1: 652, T2: 132, Failed: 10944)  Processed 15,600 / 15,802 ETFs (T1: 652, T2: 132, Failed: 11025)  Processed 15,700 / 15,802 ETFs (T1: 652, T2: 132, Failed: 11093)  Processed 15,800 / 15,802 ETFs (T1: 652, T2: 132, Failed: 11176)  Processed 15,900 / 15,802 ETFs (T1: 652, T2: 132, Failed: 11266)  Processed 16,000 / 15,802 ETFs (T1: 652, T2: 132, Failed: 11348)  Processed 16,100 / 15,802 ETFs (T1: 652, T2: 132, Failed: 11436)  Processed 16,200 / 15,802 ETFs (T1: 652, T2: 132, Failed: 11529)  Processed 16,300 / 15,802 ETFs (T1: 652, T2: 132, Failed: 11610)  Processed 16,400 / 15,802 ETFs (T1: 652, T2: 132, Failed: 11697)  Processed 16,500 / 15,802 ETFs (T1: 652, T2: 132, Failed: 11773)  Processed 16,600 / 15,802 ETFs (T1: 652, T2: 132, Failed: 11839)  Processed 16,900 / 15,802 ETFs (T1: 652, T2: 132, Failed: 12073)  Processed 17,000 / 15,802 ETFs (T1: 652, T2: 132, Failed: 12157)  Processed 17,100 / 15,802 ETFs (T1: 652, T2: 132, Failed: 12239)  Processed 17,200 / 15,802 ETFs (T1: 652, T2: 132, Failed: 12319)  Processed 17,300 / 15,802 ETFs (T1: 652, T2: 132, Failed: 12415)  Processed 17,600 / 15,802 ETFs (T1: 652, T2: 132, Failed: 12667)  Processed 17,700 / 15,802 ETFs (T1: 652, T2: 132, Failed: 12748)  Processed 17,800 / 15,802 ETFs (T1: 652, T2: 132, Failed: 12838)  Processed 17,900 / 15,802 ETFs (T1: 652, T2: 132, Failed: 12911)  Processed 18,000 / 15,802 ETFs (T1: 652, T2: 132, Failed: 12993)  Processed 18,100 / 15,802 ETFs (T1: 652, T2: 132, Failed: 13079)  Processed 18,200 / 15,802 ETFs (T1: 652, T2: 132, Failed: 13161)  Processed 18,300 / 15,802 ETFs (T1: 652, T2: 132, Failed: 13238)  Processed 18,600 / 15,802 ETFs (T1: 652, T2: 132, Failed: 13411)  Processed 18,700 / 15,802 ETFs (T1: 652, T2: 132, Failed: 13472)  Processed 18,800 / 15,802 ETFs (T1: 652, T2: 132, Failed: 13542)  Processed 18,900 / 15,802 ETFs (T1: 652, T2: 132, Failed: 13629)  Processed 19,000 / 15,802 ETFs (T1: 652, T2: 132, Failed: 13715)  Processed 19,100 / 15,802 ETFs (T1: 652, T2: 132, Failed: 13797)  Processed 19,200 / 15,802 ETFs (T1: 652, T2: 132, Failed: 13884)  Processed 19,300 / 15,802 ETFs (T1: 652, T2: 132, Failed: 13961)  Processed 19,400 / 15,802 ETFs (T1: 652, T2: 132, Failed: 14038)  Processed 19,500 / 15,802 ETFs (T1: 652, T2: 132, Failed: 14126)  Processed 19,600 / 15,802 ETFs (T1: 652, T2: 132, Failed: 14210)  Processed 19,800 / 15,802 ETFs (T1: 652, T2: 132, Failed: 14370)  Processed 19,900 / 15,802 ETFs (T1: 652, T2: 132, Failed: 14453)  Processed 20,000 / 15,802 ETFs (T1: 652, T2: 132, Failed: 14535)  Processed 20,100 / 15,802 ETFs (T1: 652, T2: 132, Failed: 14628)  Processed 20,200 / 15,802 ETFs (T1: 652, T2: 132, Failed: 14701)  Processed 20,300 / 15,802 ETFs (T1: 652, T2: 132, Failed: 14783)  Processed 20,400 / 15,802 ETFs (T1: 652, T2: 132, Failed: 14869)
+
+================================================================================
+Results Summary
+================================================================================
+Total ETFs processed: 15,802
+
+Tier 1 (Direct conversion): 652 (4.1%)
+Tier 2 (Name search): 132 (0.8%)
+Total with ISIN: 784 (5.0%)
+Failed: 15,018 (95.0%)
+
+Time elapsed: 28.1 minutes
+Output saved to: build/ETF/ric_to_isin_twotier_20251103_160456.csv
+
+================================================================================
+Sample Results:
+================================================================================
+ric_stored region         isin           method  match_score
+       AAA     US US46144X6105     tier1_direct     1.000000
+      AAAA     US US02072Q6897 tier2_best_match     0.735849
+      AAAU     US US38150K1034     tier1_direct     1.000000
+      AADR     US US00768Y2063     tier1_direct     1.000000
+      AALG     US US8829273122     tier1_direct     1.000000
+      AAPB     US         None           failed          NaN
+      AAPD     US US25461A3041     tier1_direct     1.000000
+      AAPR     US US45783Y3356     tier1_direct     1.000000
+      AAPU     US US25461A8743 tier2_best_match     0.566667
+      AAPW     US US77926X7912     tier1_direct     1.000000
+      AAPX     US US26923N6296     tier1_direct     1.000000
+      AAPY     US US5009485005 tier2_best_match     0.750000
+      AAUM     US US87975E7922     tier1_direct     1.000000
+      AAUS     US US02072Q8539     tier1_direct     1.000000
+      AAVM     US US02072L5084     tier1_direct     1.000000
+      AAXJ     US US4642881829     tier1_direct     1.000000
+      ABCS     US         None           failed          NaN
+      ABEQ     US US90470L5681     tier1_direct     1.000000
+      ABFL     US US89628W3025 tier2_best_match     0.550000
+       ABI     US         None           failed          NaN
+
+================================================================================
+Results by Method:
+================================================================================
+method
+failed                15018
+tier1_direct            652
+tier2_best_match        130
+tier2_single_match        2
+
+================================================================================
+Tier 2 Success by Region:
+================================================================================
+region
+US    90
+AU    23
+AE    13
+AR     3
+BG     3
+
+✅ Session closed

@@ -1,0 +1,188 @@
+2025-11-02 09:56:46,946 - INFO - ================================================================================
+2025-11-02 09:56:46,947 - INFO - ETF MONTHLY PANEL DATA PULL
+2025-11-02 09:56:46,947 - INFO - ================================================================================
+2025-11-02 09:56:46,947 - INFO - Start time: 2025-11-02 09:56:46.946780
+2025-11-02 09:56:46,947 - INFO - 🧪 TEST MODE ENABLED
+2025-11-02 09:56:46,947 - INFO - Date range: 2024-01-01 to 2025-10-31
+2025-11-02 09:56:46,947 - INFO - Loading token from: git_ben/ben_morningstar-2025-11-01.txt
+2025-11-02 09:56:46,948 - INFO - ✅ Token loaded
+2025-11-02 09:56:46,948 - INFO - Loading ETF list from metadata...
+2025-11-02 09:56:46,961 - INFO -    🧪 TEST MODE: Using 10 ETFs
+2025-11-02 09:56:46,962 - INFO - ✅ Loaded 10 US ETFs
+2025-11-02 09:56:46,962 - INFO -    File: build/ETF/us_etfs_metadata_for_pull.csv
+2025-11-02 09:56:46,962 - INFO - ================================================================================
+2025-11-02 09:56:46,962 - INFO - PULLING MONTHLY RETURNS
+2025-11-02 09:56:46,962 - INFO - ================================================================================
+2025-11-02 09:56:46,962 - INFO - ETFs: 10
+2025-11-02 09:56:46,962 - INFO - Date range: 2024-01-01 to 2025-10-31
+2025-11-02 09:56:46,962 - INFO - Batch size: 500
+2025-11-02 09:56:46,962 - INFO - 
+📦 Batch 1/1 (10 ETFs)...
+2025-11-02 09:56:57,671 - INFO -    ✅ Retrieved 220 ETF-month observations
+2025-11-02 09:57:21,350 - INFO - ================================================================================
+2025-11-02 09:57:21,351 - INFO - ETF MONTHLY PANEL DATA PULL
+2025-11-02 09:57:21,351 - INFO - ================================================================================
+2025-11-02 09:57:21,351 - INFO - Start time: 2025-11-02 09:57:21.350798
+2025-11-02 09:57:21,351 - INFO - 🧪 TEST MODE ENABLED
+2025-11-02 09:57:21,351 - INFO - Date range: 2024-01-01 to 2025-10-31
+2025-11-02 09:57:21,351 - INFO - Loading token from: git_ben/ben_morningstar-2025-11-01.txt
+2025-11-02 09:57:21,351 - INFO - ✅ Token loaded
+2025-11-02 09:57:21,352 - INFO - Loading ETF list from metadata...
+2025-11-02 09:57:21,372 - INFO -    🧪 TEST MODE: Using 10 ETFs
+2025-11-02 09:57:21,375 - INFO - ✅ Loaded 10 US ETFs
+2025-11-02 09:57:21,375 - INFO -    File: build/ETF/us_etfs_metadata_for_pull.csv
+2025-11-02 09:57:21,375 - INFO - ================================================================================
+2025-11-02 09:57:21,375 - INFO - PULLING MONTHLY RETURNS
+2025-11-02 09:57:21,375 - INFO - ================================================================================
+2025-11-02 09:57:21,375 - INFO - ETFs: 10
+2025-11-02 09:57:21,375 - INFO - Date range: 2024-01-01 to 2025-10-31
+2025-11-02 09:57:21,375 - INFO - Batch size: 500
+2025-11-02 09:57:21,375 - INFO - 
+📦 Batch 1/1 (10 ETFs)...
+2025-11-02 09:57:29,943 - INFO -    ✅ Retrieved 220 ETF-month observations
+2025-11-02 09:57:29,948 - INFO - 
+✅ Monthly returns panel retrieved:
+2025-11-02 09:57:29,948 - INFO -    Total observations: 220
+2025-11-02 09:57:29,948 - INFO -    Unique ETFs: 10
+2025-11-02 09:57:29,949 - INFO -    Unique months: 22
+2025-11-02 09:57:29,950 - INFO -    Date range: 2024-01-31 00:00:00 to 2025-10-31 00:00:00
+2025-11-02 09:57:29,950 - INFO -    Avg observations per ETF: 22.0
+2025-11-02 09:57:29,950 - INFO - ================================================================================
+2025-11-02 09:57:29,950 - INFO - PULLING OPERATIONS DATA (TNA/AUM/NAV TIME SERIES)
+2025-11-02 09:57:29,950 - INFO - ================================================================================
+2025-11-02 09:57:29,950 - INFO - Dataset ID: 0026-0034 (Operations)
+2025-11-02 09:57:29,950 - INFO - ETFs: 10
+2025-11-02 09:57:29,950 - INFO - Batch size: 500
+2025-11-02 09:57:29,950 - INFO - 
+📦 Batch 1/1 (10 ETFs)...
+2025-11-02 09:57:38,174 - INFO -    ✅ Retrieved 10 records
+2025-11-02 09:57:38,175 - INFO - 
+✅ Operations data retrieved:
+2025-11-02 09:57:38,175 - INFO -    Total records: 10
+2025-11-02 09:57:38,175 - INFO -    Unique ETFs: 10
+2025-11-02 09:57:38,175 - INFO -    Columns: ['Id', 'Name', 'Firm Phone', 'Firm Web Address', 'Firm Street Address', 'Firm City', 'Firm State or Province', 'Firm Country', 'Firm PostCode', 'Advisor']...
+2025-11-02 09:57:38,175 - INFO - ================================================================================
+2025-11-02 09:57:38,175 - INFO - PULLING FEES AND EXPENSES DATA
+2025-11-02 09:57:38,175 - INFO - ================================================================================
+2025-11-02 09:57:38,175 - INFO - Dataset ID: 0026-0058 (Fees and Expenses)
+2025-11-02 09:57:38,175 - INFO - ETFs: 10
+2025-11-02 09:57:38,176 - INFO - Batch size: 500
+2025-11-02 09:57:38,176 - INFO - 
+📦 Batch 1/1 (10 ETFs)...
+2025-11-02 09:57:43,111 - INFO -    ✅ Retrieved 10 records
+2025-11-02 09:57:43,112 - INFO - 
+✅ Fees data retrieved:
+2025-11-02 09:57:43,112 - INFO -    Total records: 10
+2025-11-02 09:57:43,112 - INFO -    Unique ETFs: 10
+2025-11-02 09:57:43,112 - INFO -    Columns: ['Id', 'Name', 'Prospectus Date', 'Management Fee', 'Prospectus Distribution Fee', 'Prospectus Distribution Fee Unit', 'Max Management Fee', '12b-1 Fee', 'Performance Fee', 'Deferred Load']...
+2025-11-02 09:57:43,112 - INFO - 
+================================================================================
+2025-11-02 09:57:43,112 - INFO - SAVING RESULTS
+2025-11-02 09:57:43,112 - INFO - ================================================================================
+2025-11-02 09:57:43,167 - INFO - ✅ Returns: build/ETF/monthly_panel/etf_monthly_returns_20251102_095743.parquet
+2025-11-02 09:57:43,167 - INFO -    Size: 0.0 MB
+2025-11-02 09:57:43,167 - INFO -    Records: 220
+2025-11-02 09:57:43,171 - INFO -    CSV: build/ETF/monthly_panel/etf_monthly_returns_20251102_095743.csv
+2025-11-02 09:58:12,132 - INFO - ================================================================================
+2025-11-02 09:58:12,132 - INFO - ETF MONTHLY PANEL DATA PULL
+2025-11-02 09:58:12,132 - INFO - ================================================================================
+2025-11-02 09:58:12,132 - INFO - Start time: 2025-11-02 09:58:12.132550
+2025-11-02 09:58:12,132 - INFO - 🧪 TEST MODE ENABLED
+2025-11-02 09:58:12,133 - INFO - Date range: 2024-01-01 to 2025-10-31
+2025-11-02 09:58:12,133 - INFO - Loading token from: git_ben/ben_morningstar-2025-11-01.txt
+2025-11-02 09:58:12,133 - INFO - ✅ Token loaded
+2025-11-02 09:58:12,133 - INFO - Loading ETF list from metadata...
+2025-11-02 09:58:12,145 - INFO -    🧪 TEST MODE: Using 10 ETFs
+2025-11-02 09:58:12,146 - INFO - ✅ Loaded 10 US ETFs
+2025-11-02 09:58:12,146 - INFO -    File: build/ETF/us_etfs_metadata_for_pull.csv
+2025-11-02 09:58:12,146 - INFO - ================================================================================
+2025-11-02 09:58:12,146 - INFO - PULLING MONTHLY RETURNS
+2025-11-02 09:58:12,146 - INFO - ================================================================================
+2025-11-02 09:58:12,146 - INFO - ETFs: 10
+2025-11-02 09:58:12,146 - INFO - Date range: 2024-01-01 to 2025-10-31
+2025-11-02 09:58:12,146 - INFO - Batch size: 500
+2025-11-02 09:58:12,146 - INFO - 
+📦 Batch 1/1 (10 ETFs)...
+2025-11-02 09:58:19,251 - INFO -    ✅ Retrieved 220 ETF-month observations
+2025-11-02 09:58:19,256 - INFO - 
+✅ Monthly returns panel retrieved:
+2025-11-02 09:58:19,256 - INFO -    Total observations: 220
+2025-11-02 09:58:19,257 - INFO -    Unique ETFs: 10
+2025-11-02 09:58:19,257 - INFO -    Unique months: 22
+2025-11-02 09:58:19,258 - INFO -    Date range: 2024-01-31 00:00:00 to 2025-10-31 00:00:00
+2025-11-02 09:58:19,258 - INFO -    Avg observations per ETF: 22.0
+2025-11-02 09:58:19,258 - INFO - ================================================================================
+2025-11-02 09:58:19,258 - INFO - PULLING OPERATIONS DATA (TNA/AUM/NAV TIME SERIES)
+2025-11-02 09:58:19,258 - INFO - ================================================================================
+2025-11-02 09:58:19,258 - INFO - Dataset ID: 0026-0034 (Operations)
+2025-11-02 09:58:19,258 - INFO - ETFs: 10
+2025-11-02 09:58:19,258 - INFO - Batch size: 500
+2025-11-02 09:58:19,258 - INFO - 
+📦 Batch 1/1 (10 ETFs)...
+2025-11-02 09:58:28,151 - INFO -    ✅ Retrieved 10 records
+2025-11-02 09:58:28,151 - INFO - 
+✅ Operations data retrieved:
+2025-11-02 09:58:28,151 - INFO -    Total records: 10
+2025-11-02 09:58:28,152 - INFO -    Unique ETFs: 10
+2025-11-02 09:58:28,152 - INFO -    Columns: ['Id', 'Name', 'Firm Phone', 'Firm Web Address', 'Firm Street Address', 'Firm City', 'Firm State or Province', 'Firm Country', 'Firm PostCode', 'Advisor']...
+2025-11-02 09:58:28,152 - INFO - ================================================================================
+2025-11-02 09:58:28,152 - INFO - PULLING FEES AND EXPENSES DATA
+2025-11-02 09:58:28,152 - INFO - ================================================================================
+2025-11-02 09:58:28,152 - INFO - Dataset ID: 0026-0058 (Fees and Expenses)
+2025-11-02 09:58:28,152 - INFO - ETFs: 10
+2025-11-02 09:58:28,152 - INFO - Batch size: 500
+2025-11-02 09:58:28,152 - INFO - 
+📦 Batch 1/1 (10 ETFs)...
+2025-11-02 09:58:32,411 - INFO -    ✅ Retrieved 10 records
+2025-11-02 09:58:32,411 - INFO - 
+✅ Fees data retrieved:
+2025-11-02 09:58:32,411 - INFO -    Total records: 10
+2025-11-02 09:58:32,412 - INFO -    Unique ETFs: 10
+2025-11-02 09:58:32,412 - INFO -    Columns: ['Id', 'Name', 'Prospectus Date', 'Management Fee', 'Prospectus Distribution Fee', 'Prospectus Distribution Fee Unit', 'Max Management Fee', '12b-1 Fee', 'Performance Fee', 'Deferred Load']...
+2025-11-02 09:58:32,412 - INFO - 
+================================================================================
+2025-11-02 09:58:32,412 - INFO - SAVING RESULTS
+2025-11-02 09:58:32,412 - INFO - ================================================================================
+2025-11-02 09:58:32,455 - INFO - ✅ Returns: build/ETF/monthly_panel/etf_monthly_returns_20251102_095832.parquet
+2025-11-02 09:58:32,455 - INFO -    Size: 0.0 MB
+2025-11-02 09:58:32,455 - INFO -    Records: 220
+2025-11-02 09:58:32,458 - INFO -    CSV: build/ETF/monthly_panel/etf_monthly_returns_20251102_095832.csv
+2025-11-02 09:58:32,493 - INFO - 
+✅ Operations: build/ETF/monthly_panel/etf_operations_tna_nav_20251102_095832.parquet
+2025-11-02 09:58:32,493 - INFO -    Size: 0.2 MB
+2025-11-02 09:58:32,493 - INFO -    Records: 10
+2025-11-02 09:58:32,499 - INFO -    CSV: build/ETF/monthly_panel/etf_operations_tna_nav_20251102_095832.csv
+2025-11-02 09:58:32,515 - INFO - 
+✅ Fees: build/ETF/monthly_panel/etf_fees_expenses_20251102_095832.parquet
+2025-11-02 09:58:32,515 - INFO -    Size: 0.1 MB
+2025-11-02 09:58:32,515 - INFO -    Records: 10
+2025-11-02 09:58:32,517 - INFO -    CSV: build/ETF/monthly_panel/etf_fees_expenses_20251102_095832.csv
+2025-11-02 09:58:32,517 - INFO - 
+================================================================================
+2025-11-02 09:58:32,517 - INFO - ✅ COMPLETE!
+2025-11-02 09:58:32,517 - INFO - ================================================================================
+2025-11-02 09:58:32,517 - INFO - Duration: 0.3 minutes
+2025-11-02 09:58:32,517 - INFO - Files saved: 3
+2025-11-02 09:58:32,517 - INFO - 
+Data summary:
+2025-11-02 09:58:32,517 - INFO -   Returns: 220 ETF-month observations
+2025-11-02 09:58:32,517 - INFO -   Operations: 10 records
+2025-11-02 09:58:32,517 - INFO -   Fees: 10 records
+2025-11-02 10:01:45,773 - INFO - ================================================================================
+2025-11-02 10:01:45,773 - INFO - ETF MONTHLY PANEL DATA PULL
+2025-11-02 10:01:45,773 - INFO - ================================================================================
+2025-11-02 10:01:45,773 - INFO - Start time: 2025-11-02 10:01:45.773266
+2025-11-02 10:01:45,773 - INFO - Date range: 2000-01-01 to 2025-10-31
+2025-11-02 10:01:45,774 - INFO - Loading token from: git_ben/ben_morningstar-2025-11-02.txt
+2025-11-02 10:01:45,774 - INFO - ✅ Token loaded
+2025-11-02 10:01:45,774 - INFO - Loading ETF list from metadata...
+2025-11-02 10:01:45,786 - INFO - ✅ Loaded 4558 US ETFs
+2025-11-02 10:01:45,786 - INFO -    File: build/ETF/us_etfs_metadata_for_pull.csv
+2025-11-02 10:01:45,786 - INFO - ================================================================================
+2025-11-02 10:01:45,786 - INFO - PULLING MONTHLY RETURNS
+2025-11-02 10:01:45,786 - INFO - ================================================================================
+2025-11-02 10:01:45,786 - INFO - ETFs: 4558
+2025-11-02 10:01:45,786 - INFO - Date range: 2000-01-01 to 2025-10-31
+2025-11-02 10:01:45,786 - INFO - Batch size: 500
+2025-11-02 10:01:45,786 - INFO - 
+📦 Batch 1/10 (500 ETFs)...

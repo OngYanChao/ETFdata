@@ -1,0 +1,218 @@
+2025-11-03 13:01:05,853 - INFO - Loading token from: git_ben/ben_morningstar-2025-11-03.txt
+2025-11-03 13:01:05,853 - INFO - ✅ Authentication token loaded
+2025-11-03 13:01:06,070 - INFO - ✅ Morningstar API imported successfully
+2025-11-03 13:01:06,070 - INFO - ================================================================================
+2025-11-03 13:01:06,070 - INFO - PARALLEL RIC TO MORNINGSTAR SECID MAPPING
+2025-11-03 13:01:06,070 - INFO - ================================================================================
+2025-11-03 13:01:06,070 - INFO - 
+📊 Loading LSEG data from: build/ETF/LSEG_ETFBASE_20251024_173146 (1).parquet
+2025-11-03 13:01:06,157 - INFO -    Total ETFs: 20,584
+2025-11-03 13:01:06,162 - INFO -    Active ETFs: 15,802
+2025-11-03 13:01:06,165 - INFO -    Unique RIC symbols: 15,802
+2025-11-03 13:01:06,165 - INFO - 
+🧪 Testing with sample...
+2025-11-03 13:01:06,743 - INFO -    ✅ SPY: FEUSA00001 - SPDR® S&P 500® ETF
+2025-11-03 13:01:07,494 - INFO -    ✅ AU:A200X: F0000139JD - BetaShares Australia 200 ETF
+2025-11-03 13:01:08,271 - INFO -    ✅ CA:AAPU: F00001QVKW - SavvyLong (2X) AAPL ETF
+2025-11-03 13:01:08,271 - INFO - 
+🚀 Starting parallel mapping with 10 workers...
+2025-11-03 13:01:17,124 - INFO -    Progress: 100/15,802 | Found: 93 | Failed: 7
+2025-11-03 13:01:24,886 - INFO -    Progress: 200/15,802 | Found: 183 | Failed: 17
+2025-11-03 13:01:29,447 - INFO -    Progress: 300/15,802 | Found: 183 | Failed: 117
+2025-11-03 13:01:34,106 - INFO -    Progress: 400/15,802 | Found: 183 | Failed: 217
+2025-11-03 13:01:38,599 - INFO -    Progress: 500/15,802 | Found: 183 | Failed: 317
+2025-11-03 13:01:43,091 - INFO -    Progress: 600/15,802 | Found: 183 | Failed: 417
+2025-11-03 13:01:47,583 - INFO -    Progress: 700/15,802 | Found: 183 | Failed: 517
+2025-11-03 13:01:52,517 - INFO -    Progress: 800/15,802 | Found: 183 | Failed: 617
+2025-11-03 13:01:57,043 - INFO -    Progress: 900/15,802 | Found: 183 | Failed: 717
+2025-11-03 13:02:01,696 - INFO -    Progress: 1,000/15,802 | Found: 183 | Failed: 817
+2025-11-03 13:02:06,807 - INFO -    Progress: 1,100/15,802 | Found: 191 | Failed: 909
+2025-11-03 13:02:11,868 - INFO -    Progress: 1,200/15,802 | Found: 202 | Failed: 998
+2025-11-03 13:02:16,935 - INFO -    Progress: 1,300/15,802 | Found: 210 | Failed: 1,090
+2025-11-03 13:02:22,037 - INFO -    Progress: 1,400/15,802 | Found: 225 | Failed: 1,175
+2025-11-03 13:02:27,242 - INFO -    Progress: 1,500/15,802 | Found: 242 | Failed: 1,258
+2025-11-03 13:02:32,571 - INFO -    Progress: 1,600/15,802 | Found: 260 | Failed: 1,340
+2025-11-03 13:02:38,000 - INFO -    Progress: 1,700/15,802 | Found: 277 | Failed: 1,423
+2025-11-03 13:02:43,284 - INFO -    Progress: 1,800/15,802 | Found: 293 | Failed: 1,507
+2025-11-03 13:02:48,339 - INFO -    Progress: 1,900/15,802 | Found: 310 | Failed: 1,590
+2025-11-03 13:02:53,745 - INFO -    Progress: 2,000/15,802 | Found: 328 | Failed: 1,672
+2025-11-03 13:02:58,921 - INFO -    Progress: 2,100/15,802 | Found: 346 | Failed: 1,754
+2025-11-03 13:03:04,431 - INFO -    Progress: 2,200/15,802 | Found: 364 | Failed: 1,836
+2025-11-03 13:03:09,924 - INFO -    Progress: 2,300/15,802 | Found: 381 | Failed: 1,919
+2025-11-03 13:03:15,375 - INFO -    Progress: 2,400/15,802 | Found: 398 | Failed: 2,002
+2025-11-03 13:03:20,890 - INFO -    Progress: 2,500/15,802 | Found: 417 | Failed: 2,083
+2025-11-03 13:03:26,640 - INFO -    Progress: 2,600/15,802 | Found: 436 | Failed: 2,164
+2025-11-03 13:03:32,196 - INFO -    Progress: 2,700/15,802 | Found: 454 | Failed: 2,246
+2025-11-03 13:03:38,105 - INFO -    Progress: 2,800/15,802 | Found: 472 | Failed: 2,328
+2025-11-03 13:03:44,142 - INFO -    Progress: 2,900/15,802 | Found: 493 | Failed: 2,407
+2025-11-03 13:03:49,451 - INFO -    Progress: 3,000/15,802 | Found: 511 | Failed: 2,489
+2025-11-03 13:03:54,856 - INFO -    Progress: 3,100/15,802 | Found: 529 | Failed: 2,571
+2025-11-03 13:04:00,088 - INFO -    Progress: 3,200/15,802 | Found: 546 | Failed: 2,654
+2025-11-03 13:04:05,603 - INFO -    Progress: 3,300/15,802 | Found: 565 | Failed: 2,735
+2025-11-03 13:04:10,702 - INFO -    Progress: 3,400/15,802 | Found: 582 | Failed: 2,818
+2025-11-03 13:04:15,858 - INFO -    Progress: 3,500/15,802 | Found: 599 | Failed: 2,901
+2025-11-03 13:04:21,209 - INFO -    Progress: 3,600/15,802 | Found: 617 | Failed: 2,983
+2025-11-03 13:04:26,301 - INFO -    Progress: 3,700/15,802 | Found: 631 | Failed: 3,069
+2025-11-03 13:04:32,157 - INFO -    Progress: 3,800/15,802 | Found: 647 | Failed: 3,153
+2025-11-03 13:04:37,311 - INFO -    Progress: 3,900/15,802 | Found: 655 | Failed: 3,245
+2025-11-03 13:04:42,823 - INFO -    Progress: 4,000/15,802 | Found: 664 | Failed: 3,336
+2025-11-03 13:04:48,139 - INFO -    Progress: 4,100/15,802 | Found: 679 | Failed: 3,421
+2025-11-03 13:04:53,451 - INFO -    Progress: 4,200/15,802 | Found: 684 | Failed: 3,516
+2025-11-03 13:04:58,795 - INFO -    Progress: 4,300/15,802 | Found: 692 | Failed: 3,608
+2025-11-03 13:05:03,966 - INFO -    Progress: 4,400/15,802 | Found: 702 | Failed: 3,698
+2025-11-03 13:05:09,040 - INFO -    Progress: 4,500/15,802 | Found: 707 | Failed: 3,793
+2025-11-03 13:05:14,773 - INFO -    Progress: 4,600/15,802 | Found: 714 | Failed: 3,886
+2025-11-03 13:05:19,673 - INFO -    Progress: 4,700/15,802 | Found: 722 | Failed: 3,978
+2025-11-03 13:05:24,861 - INFO -    Progress: 4,800/15,802 | Found: 729 | Failed: 4,071
+2025-11-03 13:05:30,085 - INFO -    Progress: 4,900/15,802 | Found: 736 | Failed: 4,164
+2025-11-03 13:05:35,522 - INFO -    Progress: 5,000/15,802 | Found: 745 | Failed: 4,255
+2025-11-03 13:05:40,983 - INFO -    Progress: 5,100/15,802 | Found: 749 | Failed: 4,351
+2025-11-03 13:05:46,820 - INFO -    Progress: 5,200/15,802 | Found: 767 | Failed: 4,433
+2025-11-03 13:05:54,838 - INFO -    Progress: 5,300/15,802 | Found: 794 | Failed: 4,506
+2025-11-03 13:06:00,355 - INFO -    Progress: 5,400/15,802 | Found: 810 | Failed: 4,590
+2025-11-03 13:06:05,607 - INFO -    Progress: 5,500/15,802 | Found: 828 | Failed: 4,672
+2025-11-03 13:06:12,734 - INFO -    Progress: 5,600/15,802 | Found: 852 | Failed: 4,748
+2025-11-03 13:06:21,209 - INFO -    Progress: 5,700/15,802 | Found: 880 | Failed: 4,820
+2025-11-03 13:06:26,740 - INFO -    Progress: 5,800/15,802 | Found: 898 | Failed: 4,902
+2025-11-03 13:06:32,590 - INFO -    Progress: 5,900/15,802 | Found: 918 | Failed: 4,982
+2025-11-03 13:06:38,551 - INFO -    Progress: 6,000/15,802 | Found: 936 | Failed: 5,064
+2025-11-03 13:06:44,582 - INFO -    Progress: 6,100/15,802 | Found: 954 | Failed: 5,146
+2025-11-03 13:06:50,675 - INFO -    Progress: 6,200/15,802 | Found: 972 | Failed: 5,228
+2025-11-03 13:06:56,137 - INFO -    Progress: 6,300/15,802 | Found: 991 | Failed: 5,309
+2025-11-03 13:07:01,806 - INFO -    Progress: 6,400/15,802 | Found: 1,010 | Failed: 5,390
+2025-11-03 13:07:07,257 - INFO -    Progress: 6,500/15,802 | Found: 1,027 | Failed: 5,473
+2025-11-03 13:07:12,303 - INFO -    Progress: 6,600/15,802 | Found: 1,044 | Failed: 5,556
+2025-11-03 13:07:17,362 - INFO -    Progress: 6,700/15,802 | Found: 1,061 | Failed: 5,639
+2025-11-03 13:07:22,609 - INFO -    Progress: 6,800/15,802 | Found: 1,079 | Failed: 5,721
+2025-11-03 13:07:28,067 - INFO -    Progress: 6,900/15,802 | Found: 1,096 | Failed: 5,804
+2025-11-03 13:07:33,705 - INFO -    Progress: 7,000/15,802 | Found: 1,115 | Failed: 5,885
+2025-11-03 13:07:38,746 - INFO -    Progress: 7,100/15,802 | Found: 1,131 | Failed: 5,969
+2025-11-03 13:07:44,274 - INFO -    Progress: 7,200/15,802 | Found: 1,147 | Failed: 6,053
+2025-11-03 13:07:49,543 - INFO -    Progress: 7,300/15,802 | Found: 1,165 | Failed: 6,135
+2025-11-03 13:07:54,780 - INFO -    Progress: 7,400/15,802 | Found: 1,183 | Failed: 6,217
+2025-11-03 13:07:59,973 - INFO -    Progress: 7,500/15,802 | Found: 1,199 | Failed: 6,301
+2025-11-03 13:08:05,227 - INFO -    Progress: 7,600/15,802 | Found: 1,210 | Failed: 6,390
+2025-11-03 13:08:10,642 - INFO -    Progress: 7,700/15,802 | Found: 1,216 | Failed: 6,484
+2025-11-03 13:08:15,681 - INFO -    Progress: 7,800/15,802 | Found: 1,229 | Failed: 6,571
+2025-11-03 13:08:20,741 - INFO -    Progress: 7,900/15,802 | Found: 1,238 | Failed: 6,662
+2025-11-03 13:08:26,334 - INFO -    Progress: 8,000/15,802 | Found: 1,256 | Failed: 6,744
+2025-11-03 13:08:31,664 - INFO -    Progress: 8,100/15,802 | Found: 1,273 | Failed: 6,827
+2025-11-03 13:08:36,996 - INFO -    Progress: 8,200/15,802 | Found: 1,291 | Failed: 6,909
+2025-11-03 13:08:42,252 - INFO -    Progress: 8,300/15,802 | Found: 1,309 | Failed: 6,991
+2025-11-03 13:08:47,427 - INFO -    Progress: 8,400/15,802 | Found: 1,326 | Failed: 7,074
+2025-11-03 13:08:52,460 - INFO -    Progress: 8,500/15,802 | Found: 1,341 | Failed: 7,159
+2025-11-03 13:08:57,575 - INFO -    Progress: 8,600/15,802 | Found: 1,358 | Failed: 7,242
+2025-11-03 13:09:04,211 - INFO -    Progress: 8,700/15,802 | Found: 1,380 | Failed: 7,320
+2025-11-03 13:09:09,977 - INFO -    Progress: 8,800/15,802 | Found: 1,398 | Failed: 7,402
+2025-11-03 13:09:15,281 - INFO -    Progress: 8,900/15,802 | Found: 1,416 | Failed: 7,484
+2025-11-03 13:09:20,510 - INFO -    Progress: 9,000/15,802 | Found: 1,432 | Failed: 7,568
+2025-11-03 13:09:27,956 - INFO -    Progress: 9,100/15,802 | Found: 1,456 | Failed: 7,644
+2025-11-03 13:09:34,239 - INFO -    Progress: 9,200/15,802 | Found: 1,477 | Failed: 7,723
+2025-11-03 13:09:39,797 - INFO -    Progress: 9,300/15,802 | Found: 1,495 | Failed: 7,805
+2025-11-03 13:09:45,175 - INFO -    Progress: 9,400/15,802 | Found: 1,508 | Failed: 7,892
+2025-11-03 13:09:50,530 - INFO -    Progress: 9,500/15,802 | Found: 1,509 | Failed: 7,991
+2025-11-03 13:09:56,750 - INFO -    Progress: 9,600/15,802 | Found: 1,512 | Failed: 8,088
+2025-11-03 13:10:01,944 - INFO -    Progress: 9,700/15,802 | Found: 1,529 | Failed: 8,171
+2025-11-03 13:10:07,124 - INFO -    Progress: 9,800/15,802 | Found: 1,542 | Failed: 8,258
+2025-11-03 13:10:12,382 - INFO -    Progress: 9,900/15,802 | Found: 1,555 | Failed: 8,345
+2025-11-03 13:10:17,627 - INFO -    Progress: 10,000/15,802 | Found: 1,556 | Failed: 8,444
+2025-11-03 13:10:23,483 - INFO -    Progress: 10,100/15,802 | Found: 1,556 | Failed: 8,544
+2025-11-03 13:10:28,639 - INFO -    Progress: 10,200/15,802 | Found: 1,557 | Failed: 8,643
+2025-11-03 13:10:33,976 - INFO -    Progress: 10,300/15,802 | Found: 1,558 | Failed: 8,742
+2025-11-03 13:10:39,525 - INFO -    Progress: 10,400/15,802 | Found: 1,567 | Failed: 8,833
+2025-11-03 13:10:44,787 - INFO -    Progress: 10,500/15,802 | Found: 1,573 | Failed: 8,927
+2025-11-03 13:10:50,854 - INFO -    Progress: 10,600/15,802 | Found: 1,579 | Failed: 9,021
+2025-11-03 13:10:56,142 - INFO -    Progress: 10,700/15,802 | Found: 1,593 | Failed: 9,107
+2025-11-03 13:11:02,148 - INFO -    Progress: 10,800/15,802 | Found: 1,596 | Failed: 9,204
+2025-11-03 13:11:07,523 - INFO -    Progress: 10,900/15,802 | Found: 1,604 | Failed: 9,296
+2025-11-03 13:11:12,898 - INFO -    Progress: 11,000/15,802 | Found: 1,622 | Failed: 9,378
+2025-11-03 13:11:18,604 - INFO -    Progress: 11,100/15,802 | Found: 1,628 | Failed: 9,472
+2025-11-03 13:11:24,129 - INFO -    Progress: 11,200/15,802 | Found: 1,631 | Failed: 9,569
+2025-11-03 13:11:29,199 - INFO -    Progress: 11,300/15,802 | Found: 1,632 | Failed: 9,668
+2025-11-03 13:11:34,401 - INFO -    Progress: 11,400/15,802 | Found: 1,638 | Failed: 9,762
+2025-11-03 13:11:40,344 - INFO -    Progress: 11,500/15,802 | Found: 1,656 | Failed: 9,844
+2025-11-03 13:11:46,244 - INFO -    Progress: 11,600/15,802 | Found: 1,667 | Failed: 9,933
+2025-11-03 13:11:51,621 - INFO -    Progress: 11,700/15,802 | Found: 1,678 | Failed: 10,022
+2025-11-03 13:11:56,823 - INFO -    Progress: 11,800/15,802 | Found: 1,682 | Failed: 10,118
+2025-11-03 13:12:02,236 - INFO -    Progress: 11,900/15,802 | Found: 1,691 | Failed: 10,209
+2025-11-03 13:12:07,966 - INFO -    Progress: 12,000/15,802 | Found: 1,697 | Failed: 10,303
+2025-11-03 13:12:13,215 - INFO -    Progress: 12,100/15,802 | Found: 1,708 | Failed: 10,392
+2025-11-03 13:12:18,864 - INFO -    Progress: 12,200/15,802 | Found: 1,715 | Failed: 10,485
+2025-11-03 13:12:24,611 - INFO -    Progress: 12,300/15,802 | Found: 1,725 | Failed: 10,575
+2025-11-03 13:12:30,895 - INFO -    Progress: 12,400/15,802 | Found: 1,735 | Failed: 10,665
+2025-11-03 13:12:36,861 - INFO -    Progress: 12,500/15,802 | Found: 1,742 | Failed: 10,758
+2025-11-03 13:12:43,938 - INFO -    Progress: 12,600/15,802 | Found: 1,764 | Failed: 10,836
+2025-11-03 13:12:49,996 - INFO -    Progress: 12,700/15,802 | Found: 1,779 | Failed: 10,921
+2025-11-03 13:12:58,253 - INFO -    Progress: 12,800/15,802 | Found: 1,800 | Failed: 11,000
+2025-11-03 13:13:04,959 - INFO -    Progress: 12,900/15,802 | Found: 1,822 | Failed: 11,078
+2025-11-03 13:13:10,035 - INFO -    Progress: 13,000/15,802 | Found: 1,832 | Failed: 11,168
+2025-11-03 13:13:14,994 - INFO -    Progress: 13,100/15,802 | Found: 1,846 | Failed: 11,254
+2025-11-03 13:13:20,337 - INFO -    Progress: 13,200/15,802 | Found: 1,847 | Failed: 11,353
+2025-11-03 13:13:25,644 - INFO -    Progress: 13,300/15,802 | Found: 1,852 | Failed: 11,448
+2025-11-03 13:13:30,745 - INFO -    Progress: 13,400/15,802 | Found: 1,867 | Failed: 11,533
+2025-11-03 13:13:35,803 - INFO -    Progress: 13,500/15,802 | Found: 1,880 | Failed: 11,620
+2025-11-03 13:13:40,987 - INFO -    Progress: 13,600/15,802 | Found: 1,897 | Failed: 11,703
+2025-11-03 13:13:46,044 - INFO -    Progress: 13,700/15,802 | Found: 1,911 | Failed: 11,789
+2025-11-03 13:13:51,175 - INFO -    Progress: 13,800/15,802 | Found: 1,927 | Failed: 11,873
+2025-11-03 13:13:56,279 - INFO -    Progress: 13,900/15,802 | Found: 1,945 | Failed: 11,955
+2025-11-03 13:14:01,282 - INFO -    Progress: 14,000/15,802 | Found: 1,961 | Failed: 12,039
+2025-11-03 13:14:06,419 - INFO -    Progress: 14,100/15,802 | Found: 1,979 | Failed: 12,121
+2025-11-03 13:14:11,845 - INFO -    Progress: 14,200/15,802 | Found: 1,996 | Failed: 12,204
+2025-11-03 13:14:19,239 - INFO -    Progress: 14,300/15,802 | Found: 2,008 | Failed: 12,292
+2025-11-03 13:14:25,857 - INFO -    Progress: 14,400/15,802 | Found: 2,029 | Failed: 12,371
+2025-11-03 13:14:32,370 - INFO -    Progress: 14,500/15,802 | Found: 2,052 | Failed: 12,448
+2025-11-03 13:14:37,724 - INFO -    Progress: 14,600/15,802 | Found: 2,069 | Failed: 12,531
+2025-11-03 13:14:42,826 - INFO -    Progress: 14,700/15,802 | Found: 2,081 | Failed: 12,619
+2025-11-03 13:14:48,214 - INFO -    Progress: 14,800/15,802 | Found: 2,096 | Failed: 12,704
+2025-11-03 13:14:53,411 - INFO -    Progress: 14,900/15,802 | Found: 2,111 | Failed: 12,789
+2025-11-03 13:14:58,971 - INFO -    Progress: 15,000/15,802 | Found: 2,124 | Failed: 12,876
+2025-11-03 13:15:04,854 - INFO -    Progress: 15,100/15,802 | Found: 2,138 | Failed: 12,962
+2025-11-03 13:15:10,290 - INFO -    Progress: 15,200/15,802 | Found: 2,149 | Failed: 13,051
+2025-11-03 13:15:15,900 - INFO -    Progress: 15,300/15,802 | Found: 2,167 | Failed: 13,133
+2025-11-03 13:15:21,141 - INFO -    Progress: 15,400/15,802 | Found: 2,184 | Failed: 13,216
+2025-11-03 13:15:26,606 - INFO -    Progress: 15,500/15,802 | Found: 2,202 | Failed: 13,298
+2025-11-03 13:15:33,869 - INFO -    Progress: 15,600/15,802 | Found: 2,225 | Failed: 13,375
+2025-11-03 13:15:39,377 - INFO -    Progress: 15,700/15,802 | Found: 2,237 | Failed: 13,463
+2025-11-03 13:15:44,867 - INFO -    Progress: 15,800/15,802 | Found: 2,241 | Failed: 13,559
+2025-11-03 13:15:45,111 - INFO - 
+================================================================================
+2025-11-03 13:15:45,111 - INFO - MAPPING COMPLETE
+2025-11-03 13:15:45,111 - INFO - ================================================================================
+2025-11-03 13:15:45,111 - INFO - Total processed: 15,802
+2025-11-03 13:15:45,111 - INFO - Successfully mapped: 2,243 (14.2%)
+2025-11-03 13:15:45,111 - INFO - Failed: 13,559 (85.8%)
+2025-11-03 13:15:45,129 - INFO - 
+✅ Mapping saved to: build/ETF/ric_to_secid_mapping.csv
+2025-11-03 13:15:45,129 - INFO - 
+📊 MAPPING STATISTICS:
+2025-11-03 13:15:45,131 - INFO -    Unique SecIds: 2,234
+2025-11-03 13:15:45,131 - INFO -    Have ISIN: 2,238
+2025-11-03 13:15:45,131 - INFO -    Have FundId: 1,918
+2025-11-03 13:15:45,131 - INFO - 
+🌍 Top 10 Countries:
+2025-11-03 13:15:45,133 - INFO -    USA: 1,006
+2025-11-03 13:15:45,133 - INFO -    IRL: 440
+2025-11-03 13:15:45,133 - INFO -    CAN: 363
+2025-11-03 13:15:45,133 - INFO -    LUX: 148
+2025-11-03 13:15:45,133 - INFO -    AUS: 53
+2025-11-03 13:15:45,133 - INFO -    DEU: 40
+2025-11-03 13:15:45,133 - INFO -    VNM: 20
+2025-11-03 13:15:45,133 - INFO -    GBR: 20
+2025-11-03 13:15:45,133 - INFO -    FRA: 17
+2025-11-03 13:15:45,133 - INFO -    CYM: 13
+2025-11-03 13:15:45,133 - INFO - 
+📍 Top 10 Regions:
+2025-11-03 13:15:45,133 - INFO -    US: 929
+2025-11-03 13:15:45,133 - INFO -    CA: 316
+2025-11-03 13:15:45,133 - INFO -    DE: 296
+2025-11-03 13:15:45,133 - INFO -    GB: 200
+2025-11-03 13:15:45,133 - INFO -    CN: 102
+2025-11-03 13:15:45,133 - INFO -    KR: 89
+2025-11-03 13:15:45,133 - INFO -    CH: 73
+2025-11-03 13:15:45,133 - INFO -    FR: 44
+2025-11-03 13:15:45,133 - INFO -    TW: 35
+2025-11-03 13:15:45,133 - INFO -    BR: 32
+2025-11-03 13:15:45,133 - INFO - 
+================================================================================
+2025-11-03 13:15:45,133 - INFO - DONE
+2025-11-03 13:15:45,133 - INFO - ================================================================================

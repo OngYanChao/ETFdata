@@ -1,0 +1,9 @@
+python-dotenv
+sqlalchemy
+cryptography
+pandas
+snowflake-connector-python
+snowflake-sqlalchemy
+jupyter
+ipykernel
+notebook

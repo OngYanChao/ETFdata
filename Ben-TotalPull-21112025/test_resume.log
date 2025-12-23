@@ -1,0 +1,70 @@
+WARNING:pull_morningstar_data_robust:⚠️  Unexpected error (attempt 1/5): MdApiTaskFailure: 
+Task ID: 11df7c30-0d4e-4d85-b2fe-913e665a42c5
+Detail: You have reached your daily query limit. Query limits reset at 00:00 UTC. If you are within your terms of service and your business case requires an increase of this limit, please fill out the form at: https://go.morningstar.com/LP=6808
+WARNING:pull_morningstar_data_robust:   Retrying with 2.00s backoff...
+WARNING:pull_morningstar_data_robust:⚠️  Unexpected error (attempt 2/5): MdApiTaskFailure: 
+Task ID: 138b9226-fce8-4ab1-baca-090e79d50f6d
+Detail: You have reached your daily query limit. Query limits reset at 00:00 UTC. If you are within your terms of service and your business case requires an increase of this limit, please fill out the form at: https://go.morningstar.com/LP=6808
+WARNING:pull_morningstar_data_robust:   Retrying with 4.00s backoff...
+WARNING:pull_morningstar_data_robust:⚠️  Unexpected error (attempt 3/5): MdApiTaskFailure: 
+Task ID: 41a0d26a-0207-434b-98cc-deda02097219
+Detail: You have reached your daily query limit. Query limits reset at 00:00 UTC. If you are within your terms of service and your business case requires an increase of this limit, please fill out the form at: https://go.morningstar.com/LP=6808
+WARNING:pull_morningstar_data_robust:   Retrying with 8.00s backoff...
+WARNING:pull_morningstar_data_robust:⚠️  Unexpected error (attempt 4/5): MdApiTaskFailure: 
+Task ID: c7d282b1-d271-43a2-91ca-413bf7dbcf09
+Detail: You have reached your daily query limit. Query limits reset at 00:00 UTC. If you are within your terms of service and your business case requires an increase of this limit, please fill out the form at: https://go.morningstar.com/LP=6808
+WARNING:pull_morningstar_data_robust:   Retrying with 16.00s backoff...
+WARNING:pull_morningstar_data_robust:⚠️  Unexpected error (attempt 5/5): MdApiTaskFailure: 
+Task ID: fe02ce61-f8a1-4fa0-a530-e62a5ae73845
+Detail: You have reached your daily query limit. Query limits reset at 00:00 UTC. If you are within your terms of service and your business case requires an increase of this limit, please fill out the form at: https://go.morningstar.com/LP=6808
+ERROR:pull_morningstar_data_robust:❌ Unknown error persisted after 5 attempts
+ERROR:pull_morningstar_data_robust:❌ Failed to retrieve holdings for batch 1: 
+Task ID: fe02ce61-f8a1-4fa0-a530-e62a5ae73845
+Detail: You have reached your daily query limit. Query limits reset at 00:00 UTC. If you are within your terms of service and your business case requires an increase of this limit, please fill out the form at: https://go.morningstar.com/LP=6808
+ERROR:__main__:   ❌ Error pulling 2021-02-28: 
+Task ID: fe02ce61-f8a1-4fa0-a530-e62a5ae73845
+Detail: You have reached your daily query limit. Query limits reset at 00:00 UTC. If you are within your terms of service and your business case requires an increase of this limit, please fill out the form at: https://go.morningstar.com/LP=6808
+ERROR:__main__:
+❌ Pull failed: 
+Task ID: fe02ce61-f8a1-4fa0-a530-e62a5ae73845
+Detail: You have reached your daily query limit. Query limits reset at 00:00 UTC. If you are within your terms of service and your business case requires an increase of this limit, please fill out the form at: https://go.morningstar.com/LP=6808
+Traceback (most recent call last):
+  File "/Users/bencharoenwong/Library/CloudStorage/Dropbox/China-MF_salary_cap/git_ben/pull_us_etf_holdings_optimized.py", line 245, in <module>
+    main()
+  File "/Users/bencharoenwong/Library/CloudStorage/Dropbox/China-MF_salary_cap/git_ben/pull_us_etf_holdings_optimized.py", line 151, in main
+    holdings = puller.get_holdings(
+  File "/Users/bencharoenwong/Library/CloudStorage/Dropbox/China-MF_salary_cap/git_ben/pull_morningstar_data_robust.py", line 645, in get_holdings
+    batch_holdings = _call_api()
+  File "/Users/bencharoenwong/Library/CloudStorage/Dropbox/China-MF_salary_cap/git_ben/pull_morningstar_data_robust.py", line 318, in wrapper
+    result = func(*args, **kwargs)
+  File "/Users/bencharoenwong/Library/CloudStorage/Dropbox/China-MF_salary_cap/git_ben/pull_morningstar_data_robust.py", line 637, in _call_api
+    return direct.get_holdings(
+  File "/usr/local/lib/python3.10/site-packages/typeguard/__init__.py", line 1033, in wrapper
+    retval = func(*args, **kwargs)
+  File "/usr/local/lib/python3.10/site-packages/morningstar_data/direct/holdings.py", line 179, in get_holdings
+    return mdapi.call_remote_function(
+  File "/usr/local/lib/python3.10/site-packages/morningstar_data/mdapi/_mdapi.py", line 171, in call_remote_function
+    raise exception_by_name(str(response.error_class), task_id=task.id, message=str(response.error_message)) from None
+morningstar_data.mdapi._exceptions.MdApiTaskFailure: 
+Task ID: fe02ce61-f8a1-4fa0-a530-e62a5ae73845
+Detail: You have reached your daily query limit. Query limits reset at 00:00 UTC. If you are within your terms of service and your business case requires an increase of this limit, please fill out the form at: https://go.morningstar.com/LP=6808
+Traceback (most recent call last):
+  File "/Users/bencharoenwong/Library/CloudStorage/Dropbox/China-MF_salary_cap/git_ben/pull_us_etf_holdings_optimized.py", line 245, in <module>
+    main()
+  File "/Users/bencharoenwong/Library/CloudStorage/Dropbox/China-MF_salary_cap/git_ben/pull_us_etf_holdings_optimized.py", line 151, in main
+    holdings = puller.get_holdings(
+  File "/Users/bencharoenwong/Library/CloudStorage/Dropbox/China-MF_salary_cap/git_ben/pull_morningstar_data_robust.py", line 645, in get_holdings
+    batch_holdings = _call_api()
+  File "/Users/bencharoenwong/Library/CloudStorage/Dropbox/China-MF_salary_cap/git_ben/pull_morningstar_data_robust.py", line 318, in wrapper
+    result = func(*args, **kwargs)
+  File "/Users/bencharoenwong/Library/CloudStorage/Dropbox/China-MF_salary_cap/git_ben/pull_morningstar_data_robust.py", line 637, in _call_api
+    return direct.get_holdings(
+  File "/usr/local/lib/python3.10/site-packages/typeguard/__init__.py", line 1033, in wrapper
+    retval = func(*args, **kwargs)
+  File "/usr/local/lib/python3.10/site-packages/morningstar_data/direct/holdings.py", line 179, in get_holdings
+    return mdapi.call_remote_function(
+  File "/usr/local/lib/python3.10/site-packages/morningstar_data/mdapi/_mdapi.py", line 171, in call_remote_function
+    raise exception_by_name(str(response.error_class), task_id=task.id, message=str(response.error_message)) from None
+morningstar_data.mdapi._exceptions.MdApiTaskFailure: 
+Task ID: fe02ce61-f8a1-4fa0-a530-e62a5ae73845
+Detail: You have reached your daily query limit. Query limits reset at 00:00 UTC. If you are within your terms of service and your business case requires an increase of this limit, please fill out the form at: https://go.morningstar.com/LP=6808

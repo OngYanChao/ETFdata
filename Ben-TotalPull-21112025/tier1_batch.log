@@ -1,0 +1,68 @@
+
+################################################################################
+# Tier 1 Batch ISIN Pull (Stable)
+################################################################################
+
+Loading LSEG ETFBASE...
+Total active ETFs: 15,802
+Tier 1 eligible: 10,420
+
+Regions: US, CA, DE, GB, AU, FR, CH, ZA, VN, BE, GR, IS
+
+Converting RICs to proper format...
+Converted: 10,420 RICs
+
+Opening LSEG session...
+✅ Session opened
+
+Processing in 105 batches of 100...
+================================================================================
+  Batch 1/105: 100/10,420 processed, 103 ISINs found  Batch 2/105: 200/10,420 processed, 205 ISINs found  Batch 3/105: 300/10,420 processed, 312 ISINs found  Batch 4/105: 400/10,420 processed, 416 ISINs found  Batch 5/105: 500/10,420 processed, 518 ISINs found  Batch 6/105: 600/10,420 processed, 619 ISINs found  Batch 7/105: 700/10,420 processed, 720 ISINs found  Batch 8/105: 800/10,420 processed, 823 ISINs found  Batch 9/105: 900/10,420 processed, 924 ISINs found  Batch 10/105: 1,000/10,420 processed, 1,025 ISINs found  Batch 11/105: 1,100/10,420 processed, 1,125 ISINs found  Batch 12/105: 1,200/10,420 processed, 1,225 ISINs found  Batch 13/105: 1,300/10,420 processed, 1,325 ISINs found  Batch 14/105: 1,400/10,420 processed, 1,425 ISINs found  Batch 15/105: 1,500/10,420 processed, 1,525 ISINs found  Batch 16/105: 1,600/10,420 processed, 1,625 ISINs found  Batch 17/105: 1,700/10,420 processed, 1,725 ISINs found  Batch 18/105: 1,800/10,420 processed, 1,825 ISINs found  Batch 19/105: 1,900/10,420 processed, 1,925 ISINs found  Batch 20/105: 2,000/10,420 processed, 2,025 ISINs found  Batch 21/105: 2,100/10,420 processed, 2,125 ISINs found  Batch 22/105: 2,200/10,420 processed, 2,225 ISINs found  Batch 23/105: 2,300/10,420 processed, 2,325 ISINs found  Batch 24/105: 2,400/10,420 processed, 2,425 ISINs found  Batch 25/105: 2,500/10,420 processed, 2,525 ISINs found  Batch 26/105: 2,600/10,420 processed, 2,625 ISINs found  Batch 27/105: 2,700/10,420 processed, 2,725 ISINs found  Batch 28/105: 2,800/10,420 processed, 2,826 ISINs found  Batch 29/105: 2,900/10,420 processed, 2,926 ISINs found  Batch 30/105: 3,000/10,420 processed, 3,026 ISINs found  Batch 31/105: 3,100/10,420 processed, 3,126 ISINs found  Batch 32/105: 3,200/10,420 processed, 3,226 ISINs found  Batch 33/105: 3,300/10,420 processed, 3,326 ISINs found  Batch 34/105: 3,400/10,420 processed, 3,426 ISINs found  Batch 35/105: 3,500/10,420 processed, 3,526 ISINs found  Batch 36/105: 3,600/10,420 processed, 3,626 ISINs found  Batch 37/105: 3,700/10,420 processed, 3,726 ISINs found  Batch 38/105: 3,800/10,420 processed, 3,826 ISINs found  Batch 39/105: 3,900/10,420 processed, 3,926 ISINs found  Batch 40/105: 4,000/10,420 processed, 4,026 ISINs found  Batch 41/105: 4,100/10,420 processed, 4,126 ISINs found  Batch 42/105: 4,200/10,420 processed, 4,226 ISINs found  Batch 43/105: 4,300/10,420 processed, 4,326 ISINs found  Batch 44/105: 4,400/10,420 processed, 4,426 ISINs found  Batch 45/105: 4,500/10,420 processed, 4,526 ISINs found  Batch 46/105: 4,600/10,420 processed, 4,626 ISINs found  Batch 47/105: 4,700/10,420 processed, 4,726 ISINs found  Batch 48/105: 4,800/10,420 processed, 4,826 ISINs found  Batch 49/105: 4,900/10,420 processed, 4,926 ISINs found  Batch 50/105: 5,000/10,420 processed, 5,026 ISINs found  Batch 51/105: 5,100/10,420 processed, 5,126 ISINs found  Batch 52/105: 5,200/10,420 processed, 5,227 ISINs found  Batch 53/105: 5,300/10,420 processed, 5,328 ISINs found  Batch 54/105: 5,400/10,420 processed, 5,430 ISINs found  Batch 55/105: 5,500/10,420 processed, 5,535 ISINs found  Batch 56/105: 5,600/10,420 processed, 5,644 ISINs found  Batch 57/105: 5,700/10,420 processed, 5,749 ISINs found  Batch 58/105: 5,800/10,420 processed, 5,849 ISINs found  Batch 59/105: 5,900/10,420 processed, 5,949 ISINs found  Batch 60/105: 6,000/10,420 processed, 6,049 ISINs found  Batch 61/105: 6,100/10,420 processed, 6,149 ISINs found  Batch 62/105: 6,200/10,420 processed, 6,249 ISINs found  Batch 63/105: 6,300/10,420 processed, 6,349 ISINs found  Batch 64/105: 6,400/10,420 processed, 6,449 ISINs found  Batch 65/105: 6,500/10,420 processed, 6,549 ISINs found  Batch 66/105: 6,600/10,420 processed, 6,649 ISINs found  Batch 67/105: 6,700/10,420 processed, 6,749 ISINs found  Batch 68/105: 6,800/10,420 processed, 6,849 ISINs found  Batch 69/105: 6,900/10,420 processed, 6,949 ISINs found  Batch 70/105: 7,000/10,420 processed, 7,049 ISINs found  Batch 71/105: 7,100/10,420 processed, 7,149 ISINs found  Batch 72/105: 7,200/10,420 processed, 7,249 ISINs found  Batch 73/105: 7,300/10,420 processed, 7,349 ISINs found  Batch 74/105: 7,400/10,420 processed, 7,450 ISINs found  Batch 75/105: 7,500/10,420 processed, 7,550 ISINs found  Batch 76/105: 7,600/10,420 processed, 7,653 ISINs found  Batch 77/105: 7,700/10,420 processed, 7,755 ISINs found  Batch 78/105: 7,800/10,420 processed, 7,856 ISINs found  Batch 79/105: 7,900/10,420 processed, 7,956 ISINs found  Batch 80/105: 8,000/10,420 processed, 8,058 ISINs found  Batch 81/105: 8,100/10,420 processed, 8,160 ISINs found  Batch 82/105: 8,200/10,420 processed, 8,268 ISINs found  Batch 83/105: 8,300/10,420 processed, 8,370 ISINs found  Batch 84/105: 8,400/10,420 processed, 8,473 ISINs found  Batch 85/105: 8,500/10,420 processed, 8,576 ISINs found  Batch 86/105: 8,600/10,420 processed, 8,676 ISINs found  Batch 87/105: 8,700/10,420 processed, 8,778 ISINs found  Batch 88/105: 8,800/10,420 processed, 8,878 ISINs found  Batch 89/105: 8,900/10,420 processed, 8,978 ISINs found  Batch 90/105: 9,000/10,420 processed, 9,079 ISINs found  Batch 91/105: 9,100/10,420 processed, 9,180 ISINs found  Batch 92/105: 9,200/10,420 processed, 9,280 ISINs found  Batch 93/105: 9,300/10,420 processed, 9,381 ISINs found  Batch 94/105: 9,400/10,420 processed, 9,482 ISINs found  Batch 95/105: 9,500/10,420 processed, 9,582 ISINs found  Batch 96/105: 9,600/10,420 processed, 9,683 ISINs found  Batch 97/105: 9,700/10,420 processed, 9,783 ISINs found  Batch 98/105: 9,800/10,420 processed, 9,884 ISINs found  Batch 99/105: 9,900/10,420 processed, 9,984 ISINs found  Batch 100/105: 10,000/10,420 processed, 10,085 ISINs found  Batch 101/105: 10,100/10,420 processed, 10,187 ISINs found  Batch 102/105: 10,200/10,420 processed, 10,287 ISINs found  Batch 103/105: 10,300/10,420 processed, 10,388 ISINs found  Batch 104/105: 10,400/10,420 processed, 10,488 ISINs found  Batch 105/105: 10,420/10,420 processed, 10,508 ISINs found
+
+================================================================================
+RESULTS
+================================================================================
+Total processed: 10,508
+ISINs found: 10,508 (100.0%)
+Time: 7.0 minutes
+Output: build/ETF/ric_to_isin_tier1_batch_20251104_120137.csv
+
+By region:
+region
+AU     448
+BE       1
+CA    1770
+CH     441
+DE    1556
+FR     427
+GB    1087
+GR       1
+IS       1
+US    4639
+VN      18
+ZA     119
+
+Sample:
+ ric region ric_proper         ISIN
+ AAA     US        AAA US46144X6105
+AAAA     US       AAAA             
+AAAU     US       AAAU US38150K1034
+AADR     US       AADR US00768Y2063
+AALG     US       AALG US8829273122
+AAPB     US       AAPB             
+AAPD     US       AAPD US25461A3041
+AAPR     US       AAPR US45783Y3356
+AAPU     US       AAPU             
+AAPW     US       AAPW US77926X7912
+AAPX     US       AAPX US26923N6296
+AAPY     US       AAPY             
+AAUM     US       AAUM US87975E7922
+AAUS     US       AAUS US02072Q8539
+AAVM     US       AAVM US02072L5084
+AAXJ     US       AAXJ US4642881829
+ABCS     US       ABCS             
+ABEQ     US       ABEQ US90470L5681
+ABFL     US       ABFL             
+ ABI     US        ABI             
+
+✅ Complete

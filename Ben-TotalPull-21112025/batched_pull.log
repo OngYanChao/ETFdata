@@ -1,0 +1,6 @@
+An error occurred while requesting URL('http://localhost:9000/api/rdp/discovery/search/v1/').
+	RemoteProtocolError('Server disconnected without sending a response.')
+An error occurred while requesting URL('http://localhost:9000/api/rdp/discovery/search/v1/').
+	RemoteProtocolError('Server disconnected without sending a response.')
+An error occurred while requesting URL('http://localhost:9000/api/rdp/discovery/search/v1/').
+	RemoteProtocolError('Server disconnected without sending a response.')

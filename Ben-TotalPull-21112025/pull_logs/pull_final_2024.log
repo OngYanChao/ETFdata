@@ -1,0 +1,13 @@
+WARNING:pull_morningstar_data_robust:🌐 Connection error (attempt 1/5): 
+Task ID: 0c5431e7-5885-400c-978c-de6fc8f3f921
+Detail: ReadTimeout(ReadTimeoutError("HTTPSConnectionPool(host='us-api-proxy.morningstar.com', port=443): Read timed out. (read timeout=5)"))
+WARNING:pull_morningstar_data_robust:   Waiting 2.00s before retry...
+WARNING:pull_morningstar_data_robust:🌐 Connection error (attempt 1/5): MdApiRequestException
+URL: https://www.us-api-proxy.morningstar.com/md-api/v1/get_holdings
+Request ID: 874fda44-f8d5-4977-a8d6-d3c57c7567b7
+Detail: HTTPSConnectionPool(host='www.us-api-proxy.morningstar.com', port=443): Read timed out. (read timeout=5)
+WARNING:pull_morningstar_data_robust:   Waiting 2.00s before retry...
+WARNING:pull_morningstar_data_robust:🌐 Connection error (attempt 1/5): 
+Task ID: 7ad46c43-fe8b-4bfd-a8be-7aa6637e72b3
+Detail: ConnectionError(ReadTimeoutError("HTTPSConnectionPool(host='us-api-proxy.morningstar.com', port=443): Read timed out."))
+WARNING:pull_morningstar_data_robust:   Waiting 2.00s before retry...

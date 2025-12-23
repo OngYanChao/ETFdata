@@ -1,0 +1,512 @@
+2025-11-04 20:40:47,322 - INFO - Loading token from: git_ben/ben_morningstar-2025-11-04.txt
+2025-11-04 20:40:47,322 - INFO - ✅ Token loaded
+2025-11-04 20:40:47,713 - INFO - ================================================================================
+2025-11-04 20:40:47,713 - INFO - RETRYING FAILED ISIN MAPPINGS
+2025-11-04 20:40:47,713 - INFO - ================================================================================
+2025-11-04 20:40:47,713 - INFO - 
+Loading failed ISINs from: build/ETF/failed_isins_for_retry.csv
+2025-11-04 20:40:47,720 - INFO - ISINs to retry: 181
+2025-11-04 20:40:47,720 - INFO - 
+By region:
+2025-11-04 20:40:47,724 - INFO -   US: 103
+2025-11-04 20:40:47,724 - INFO -   CA: 20
+2025-11-04 20:40:47,724 - INFO -   DE: 19
+2025-11-04 20:40:47,724 - INFO -   AU: 13
+2025-11-04 20:40:47,724 - INFO -   VN: 13
+2025-11-04 20:40:47,725 - INFO -   GB: 6
+2025-11-04 20:40:47,725 - INFO -   ZA: 4
+2025-11-04 20:40:47,725 - INFO -   CH: 2
+2025-11-04 20:40:47,725 - INFO -   GR: 1
+2025-11-04 20:40:47,725 - INFO - 
+🧪 Testing with 3 sample ISINs...
+2025-11-04 20:41:00,434 - WARNING - All retries failed for US0030203360: 
+Request ID: 11799260-33e7-4958-a386-2a3b820ccab9
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: US0030203360>]
+2025-11-04 20:41:00,437 - WARNING -   ❌ US0030203360: API error - 
+Request ID: 11799260-33e7-4958-a386-2a3b820ccab9
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: US0030203360>]
+2025-11-04 20:41:11,444 - WARNING - All retries failed for US33740D1072: 
+Request ID: 87793666-abe9-473e-b203-b8f738d8be5f
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: US33740D1072>]
+2025-11-04 20:41:11,449 - WARNING -   ❌ US33740D1072: API error - 
+Request ID: 87793666-abe9-473e-b203-b8f738d8be5f
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: US33740D1072>]
+2025-11-04 20:41:22,632 - WARNING - All retries failed for US8723657396: 
+Request ID: d4b3b823-64f2-4b33-9b87-1c3783faaa60
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: US8723657396>]
+2025-11-04 20:41:22,635 - WARNING -   ❌ US8723657396: API error - 
+Request ID: d4b3b823-64f2-4b33-9b87-1c3783faaa60
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: US8723657396>]
+2025-11-04 20:41:22,636 - INFO - 
+✅ Test complete! Starting retry...
+2025-11-04 20:41:22,636 - INFO - Estimated time: ~2 minutes (slower with more retries)
+2025-11-04 20:41:33,420 - WARNING - All retries failed for US0030203360: 
+Request ID: 2d2a438f-7a94-4d32-83d5-d4c24690038d
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: US0030203360>]
+2025-11-04 20:41:44,698 - WARNING - All retries failed for US33740D1072: 
+Request ID: da0601ad-7ddb-4970-8927-916540388642
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: US33740D1072>]
+2025-11-04 20:41:55,553 - WARNING - All retries failed for US8723657396: 
+Request ID: 9dd83b51-ba47-40af-96a3-ad7f6748024c
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: US8723657396>]
+2025-11-04 20:42:06,818 - WARNING - All retries failed for US03463K8852: 
+Request ID: 20186f64-7793-4a6f-802b-7722546e37b8
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: US03463K8852>]
+2025-11-04 20:42:18,096 - WARNING - All retries failed for ROAPRBACNOR8: 
+Request ID: a1808446-0df5-4585-b122-b729eafe3753
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: ROAPRBACNOR8>]
+2025-11-04 20:42:29,201 - WARNING - All retries failed for DE000A3H3MM8: 
+Request ID: 3a74b9ca-e668-4d85-92b3-6c3c3b2c40e5
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: DE000A3H3MM8>]
+2025-11-04 20:42:40,144 - WARNING - All retries failed for AU0000389462: 
+Request ID: 37242b9d-49a8-4f5f-8c26-06a4819cc817
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: AU0000389462>]
+2025-11-04 20:42:51,283 - WARNING - All retries failed for AU0000044786: 
+Request ID: 9fce2837-ce57-4dc2-a538-912566c2c3aa
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: AU0000044786>]
+2025-11-04 20:43:02,372 - WARNING - All retries failed for AU0000044786: 
+Request ID: e0d4b487-3858-4ad4-9b2e-e00c9ffc2aea
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: AU0000044786>]
+2025-11-04 20:43:13,416 - WARNING - All retries failed for AU0000402661: 
+Request ID: 037d43c7-0ead-46d0-a149-337afca998a2
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: AU0000402661>]
+2025-11-04 20:43:24,406 - WARNING - All retries failed for AU0000420663: 
+Request ID: fea2d91b-daad-499c-bd19-9b3459253597
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: AU0000420663>]
+2025-11-04 20:43:35,365 - WARNING - All retries failed for AU0000420671: 
+Request ID: 9c745df2-6759-4d25-8002-0c51667368fe
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: AU0000420671>]
+2025-11-04 20:43:46,370 - WARNING - All retries failed for AU0000389488: 
+Request ID: 9da633f0-9bf1-41a5-9a27-1448fafcd9ab
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: AU0000389488>]
+2025-11-04 20:43:57,508 - WARNING - All retries failed for AU0000385726: 
+Request ID: dd9a79ff-c481-4588-bee6-287b8d159a7f
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: AU0000385726>]
+2025-11-04 20:44:08,575 - WARNING - All retries failed for AU0000419277: 
+Request ID: 12b75856-1aea-414a-83fb-63e892ee945f
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: AU0000419277>]
+2025-11-04 20:44:19,626 - WARNING - All retries failed for AU0000417941: 
+Request ID: 39185ef1-d2f8-4b72-9307-354dfed58cbc
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: AU0000417941>]
+2025-11-04 20:44:30,649 - WARNING - All retries failed for AU60ETL81113: 
+Request ID: f713d062-5c2e-47fe-9715-53818b3dd953
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: AU60ETL81113>]
+2025-11-04 20:44:41,641 - WARNING - All retries failed for AU0000389470: 
+Request ID: af59126c-2efe-498a-873a-e7d55c935b70
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: AU0000389470>]
+2025-11-04 20:44:52,771 - WARNING - All retries failed for AU0000030900: 
+Request ID: b37b07cc-f672-470c-8d27-07af705c6c50
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: AU0000030900>]
+2025-11-04 20:45:03,786 - WARNING - All retries failed for US5616568029: 
+Request ID: 723b6696-8f12-478b-8524-994a794970a5
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: US5616568029>]
+2025-11-04 20:45:03,789 - INFO -   20/181 | Found: 0 | Not found: 0 | API errors: 20 | ETA: 29.7min
+2025-11-04 20:45:15,051 - WARNING - All retries failed for US0770211037: 
+Request ID: 0c058c82-8f73-40c0-91de-c1aa0f731ceb
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: US0770211037>]
+2025-11-04 20:45:25,944 - WARNING - All retries failed for US33733E6749: 
+Request ID: 5c8e8af1-6b0c-4fc6-9405-911db87aaf44
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: US33733E6749>]
+2025-11-04 20:45:36,889 - WARNING - All retries failed for US09623J1060: 
+Request ID: 6e39c6db-f3e9-4574-b0a8-abfb3f8ff2d1
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: US09623J1060>]
+2025-11-04 20:45:47,853 - WARNING - All retries failed for US0919291098: 
+Request ID: f580c32a-e7a1-4f0b-86a1-7740af69a225
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: US0919291098>]
+2025-11-04 20:45:58,950 - WARNING - All retries failed for US05589K1034: 
+Request ID: c5aeeeef-28e7-4000-b869-d2618e9f8c73
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: US05589K1034>]
+2025-11-04 20:46:09,947 - WARNING - All retries failed for US74016W7002: 
+Request ID: 9968bb80-1ffa-4c6c-aca7-3e4eb83fec03
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: US74016W7002>]
+2025-11-04 20:46:20,999 - WARNING - All retries failed for US1087477832: 
+Request ID: df0f21d8-6921-433b-a5fb-91d37743c3f1
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: US1087477832>]
+2025-11-04 20:46:31,931 - WARNING - All retries failed for CA54315B6237: 
+Request ID: 1cabbe29-9654-4ee2-83f0-03daab111ce4
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: CA54315B6237>]
+2025-11-04 20:46:43,001 - WARNING - All retries failed for CA54315B6153: 
+Request ID: cff41b6e-028b-46d4-a581-f03bf2363dec
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: CA54315B6153>]
+2025-11-04 20:46:53,957 - WARNING - All retries failed for CA3799331044: 
+Request ID: fa553f1d-86a4-45a9-bb26-e26f3ac5b6e0
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: CA3799331044>]
+2025-11-04 20:47:04,904 - WARNING - All retries failed for CA54315B5999: 
+Request ID: f5e06074-1402-4df9-b73a-80845cbebe31
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: CA54315B5999>]
+2025-11-04 20:47:15,990 - WARNING - All retries failed for CA54315B6567: 
+Request ID: 54802a59-bcf3-42ec-bec4-639f1ebc3519
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: CA54315B6567>]
+2025-11-04 20:47:27,024 - WARNING - All retries failed for CA54315B5817: 
+Request ID: 50a5ab76-0007-4f75-898e-ac37944181a4
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: CA54315B5817>]
+2025-11-04 20:47:37,953 - WARNING - All retries failed for CA54315B5734: 
+Request ID: 061c6299-f932-499d-a7f1-63f99cd08111
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: CA54315B5734>]
+2025-11-04 20:47:48,949 - WARNING - All retries failed for CA26786J1030: 
+Request ID: 718ce45a-5dac-40a6-8a99-3be56ed1b9cc
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: CA26786J1030>]
+2025-11-04 20:47:59,976 - WARNING - All retries failed for CA37962N1078: 
+Request ID: de8cc67d-0faf-4cb8-9262-2cfcc305f39b
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: CA37962N1078>]
+2025-11-04 20:48:11,005 - WARNING - All retries failed for CA54315B6641: 
+Request ID: 9e8d7520-fd91-483e-bfb6-04bfdfdd33f7
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: CA54315B6641>]
+2025-11-04 20:48:22,141 - WARNING - All retries failed for CA54315B5650: 
+Request ID: b882d385-7b4a-4a6c-904b-5311b0732c09
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: CA54315B5650>]
+2025-11-04 20:48:33,106 - WARNING - All retries failed for CA65444R1073: 
+Request ID: 192fc34a-9285-41d1-99e2-48e0520b653c
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: CA65444R1073>]
+2025-11-04 20:48:44,207 - WARNING - All retries failed for CA63946M1068: 
+Request ID: f91d25a2-c54f-41d1-9a3f-67f2e0d690f9
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: CA63946M1068>]
+2025-11-04 20:48:44,208 - INFO -   40/181 | Found: 0 | Not found: 0 | API errors: 40 | ETA: 25.9min
+2025-11-04 20:48:55,284 - WARNING - All retries failed for CA37965K1003: 
+Request ID: 4b2e7217-2f23-46a3-9bef-494b960de55d
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: CA37965K1003>]
+2025-11-04 20:49:06,202 - WARNING - All retries failed for CA2207972035: 
+Request ID: 14420d21-bf38-48fb-a823-90e159e7a3ab
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: CA2207972035>]
+2025-11-04 20:49:17,125 - WARNING - All retries failed for CA54315B5577: 
+Request ID: 5a7135ba-4e69-44f8-803c-1d294addb05a
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: CA54315B5577>]
+2025-11-04 20:49:28,030 - WARNING - All retries failed for CA54315B5403: 
+Request ID: 741cf801-78f3-44dc-a11d-3c71fad5b104
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: CA54315B5403>]
+2025-11-04 20:49:39,041 - WARNING - All retries failed for CA54315B5320: 
+Request ID: e4954dd2-3b66-4e00-b60c-c0841df9c7c2
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: CA54315B5320>]
+2025-11-04 20:49:50,002 - WARNING - All retries failed for CA37965L1085: 
+Request ID: e7133c94-9729-45f2-833d-386e2b829f65
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: CA37965L1085>]
+2025-11-04 20:50:00,934 - WARNING - All retries failed for CA08664B3039: 
+Request ID: 7b5ac7b7-640f-4fe9-98ac-5817126de91f
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: CA08664B3039>]
+2025-11-04 20:50:11,889 - WARNING - All retries failed for US85520V6323: 
+Request ID: c9ecf595-96bb-4d17-bdcc-33292a39d76b
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: US85520V6323>]
+2025-11-04 20:50:22,835 - WARNING - All retries failed for GB00BVJF7H80: 
+Request ID: af7f4d26-10b5-4496-8903-acf7b9591e87
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: GB00BVJF7H80>]
+2025-11-04 20:50:33,840 - WARNING - All retries failed for LU2198883410: 
+Request ID: 3c7891ac-a8e8-49a7-b778-11f080f98aba
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: LU2198883410>]
+2025-11-04 20:50:44,895 - WARNING - All retries failed for IE00BKKFT292: 
+Request ID: d1ef4402-9269-4cb7-9110-ac8cb9ef9d30
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: IE00BKKFT292>]
+2025-11-04 20:50:55,878 - WARNING - All retries failed for MECOIGRA1HN9: 
+Request ID: 6f3c76e3-8522-4b68-971e-067ea076cc33
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: MECOIGRA1HN9>]
+2025-11-04 20:51:06,812 - WARNING - All retries failed for US22004E1091: 
+Request ID: c82b0eee-7dfe-4d47-8ad6-b256e44ab200
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: US22004E1091>]
+2025-11-04 20:51:17,951 - WARNING - All retries failed for US1406771055: 
+Request ID: 38695afb-14df-4ba7-b8fa-6e7f43756ac9
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: US1406771055>]
+2025-11-04 20:51:28,994 - WARNING - All retries failed for US8863641572: 
+Request ID: bff5aad5-a15a-4c06-9e05-36e33f985b09
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: US8863641572>]
+2025-11-04 20:51:41,296 - WARNING - All retries failed for IE000SVSL9U5: 
+Request ID: bb392d41-20ce-476b-974e-9094436e3c78
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: IE000SVSL9U5>]
+2025-11-04 20:51:52,268 - WARNING - All retries failed for LU2082997193: 
+Request ID: b4612074-6405-468b-a29f-f0ac23d05c19
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: LU2082997193>]
+2025-11-04 20:52:03,268 - WARNING - All retries failed for IE00BKKFT300: 
+Request ID: be784fbc-c765-4075-bef2-0bf0b94ef00d
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: IE00BKKFT300>]
+2025-11-04 20:52:14,229 - WARNING - All retries failed for IE00BMDX0M10: 
+Request ID: 61fca557-9302-4356-9c73-96183788c8e3
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: IE00BMDX0M10>]
+2025-11-04 20:52:25,472 - WARNING - All retries failed for IE000YKE1AQ5: 
+Request ID: abea12f4-2b14-4290-8588-2c04c5ebb1c0
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: IE000YKE1AQ5>]
+2025-11-04 20:52:25,474 - INFO -   60/181 | Found: 0 | Not found: 0 | API errors: 60 | ETA: 22.3min
+2025-11-04 20:52:36,949 - WARNING - All retries failed for IE00BMDX0K95: 
+Request ID: 138d5774-3069-484d-895d-9347846d58c1
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: IE00BMDX0K95>]
+2025-11-04 20:52:48,081 - WARNING - All retries failed for IE000ZME9TM4: 
+Request ID: 63c756a7-6f5f-4dfe-8c2f-2bb0bd7b962d
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: IE000ZME9TM4>]
+2025-11-04 20:52:59,128 - WARNING - All retries failed for IE000Y2ZYZ66: 
+Request ID: 030c3f41-b5b4-4cf2-bf88-5403ea08e5f6
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: IE000Y2ZYZ66>]
+2025-11-04 20:53:10,494 - WARNING - All retries failed for BGSRBBE05183: 
+Request ID: cf9a224c-17dd-4b22-9b0d-2918ea87aca3
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: BGSRBBE05183>]
+2025-11-04 20:53:21,614 - WARNING - All retries failed for IE00BF2B0N83: 
+Request ID: 632b379b-5ad0-4813-92fe-d30196e8225d
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: IE00BF2B0N83>]
+2025-11-04 20:53:32,677 - WARNING - All retries failed for IE000TYGG0N6: 
+Request ID: 9e3b5710-df50-4c9b-a922-1162c28301a3
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: IE000TYGG0N6>]
+2025-11-04 20:53:43,838 - WARNING - All retries failed for IE0003HV7CS6: 
+Request ID: affafe31-9fde-4b86-9984-3e72b80ac960
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: IE0003HV7CS6>]
+2025-11-04 20:53:54,836 - WARNING - All retries failed for LU1781540957: 
+Request ID: e20a42a7-a539-45ab-b16f-1119710bdca9
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: LU1781540957>]
+2025-11-04 20:54:06,010 - WARNING - All retries failed for IE0005KF09R2: 
+Request ID: 25848da9-731b-4407-b549-a2cb296782d8
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: IE0005KF09R2>]
+2025-11-04 20:54:17,121 - WARNING - All retries failed for LU3104524593: 
+Request ID: 20b6c51c-143a-4eba-a04d-3ed56de7f0ec
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: LU3104524593>]
+2025-11-04 20:54:28,259 - WARNING - All retries failed for BGSKSAX04187: 
+Request ID: 323c108e-5e65-4c2d-b55a-d5f8c7e7d590
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: BGSKSAX04187>]
+2025-11-04 20:54:39,556 - WARNING - All retries failed for BGSLOBI02187: 
+Request ID: ade378c4-8d46-463f-bb40-c325557f6c30
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: BGSLOBI02187>]
+2025-11-04 20:54:50,738 - WARNING - All retries failed for IE000V6NHO66: 
+Request ID: 2722a4a8-c348-4662-a813-42afa9dd727f
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: IE000V6NHO66>]
+2025-11-04 20:55:01,749 - WARNING - All retries failed for LU0721553864: 
+Request ID: f4cbed67-d161-4256-9d6b-470a4359a265
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: LU0721553864>]
+2025-11-04 20:55:12,806 - WARNING - All retries failed for US33738C1036: 
+Request ID: 7c0632a8-ff96-42ed-9e4b-e395ff4295e3
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: US33738C1036>]
+2025-11-04 20:55:23,998 - WARNING - All retries failed for US60462F8207: 
+Request ID: dcbe84d6-2fc5-447d-a316-02762a7e1dcd
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: US60462F8207>]
+2025-11-04 20:55:35,071 - WARNING - All retries failed for US60462F3091: 
+Request ID: 2681f5a1-4bcf-4d6b-b083-7ecafc2c53ba
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: US60462F3091>]
+2025-11-04 20:55:46,044 - WARNING - All retries failed for US25460G1461: 
+Request ID: 2099f278-bba4-4ff7-b76a-1ea765a35c25
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: US25460G1461>]
+2025-11-04 20:55:57,020 - WARNING - All retries failed for US6169624037: 
+Request ID: 681899f3-79ff-41a3-93f2-626c840e40a5
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: US6169624037>]
+2025-11-04 20:56:08,067 - WARNING - All retries failed for US6174555143: 
+Request ID: c9e9d0c5-828a-4696-be00-6e78d4c72bfc
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: US6174555143>]
+2025-11-04 20:56:08,071 - INFO -   80/181 | Found: 0 | Not found: 0 | API errors: 80 | ETA: 18.6min
+2025-11-04 20:56:19,417 - WARNING - All retries failed for US33733G1094: 
+Request ID: ef62debb-7edd-4f19-957b-88f4705e15b3
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: US33733G1094>]
+2025-11-04 20:56:30,424 - WARNING - All retries failed for US31641Q5650: 
+Request ID: 539617b5-47c5-420b-aa23-9c0a4b259d98
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: US31641Q5650>]
+2025-11-04 20:56:41,406 - WARNING - All retries failed for US31641Q5734: 
+Request ID: 67a7d9bc-5e5d-44f4-8343-c1246a9dbb63
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: US31641Q5734>]
+2025-11-04 20:56:52,337 - WARNING - All retries failed for US31641Q5817: 
+Request ID: d3c22134-8936-474a-9b32-63742dca8447
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: US31641Q5817>]
+2025-11-04 20:57:03,267 - WARNING - All retries failed for US31641Q5163: 
+Request ID: c16cef31-48d5-425b-9ce5-c8a98eb25ba3
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: US31641Q5163>]
+2025-11-04 20:57:19,168 - WARNING - All retries failed for US31641Q5403: MdApiRequestException
+URL: https://www.us-api-proxy.morningstar.com/md-api/v1/search_security
+Request ID: b063629d-0059-4316-b13e-66e9d8454e64
+Detail: HTTPSConnectionPool(host='www.us-api-proxy.morningstar.com', port=443): Read timed out. (read timeout=5)
+2025-11-04 20:57:30,187 - WARNING - All retries failed for US31606X1000: 
+Request ID: 0c3496a4-ce1c-4d92-bc3c-1dc83579cae3
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: US31606X1000>]
+2025-11-04 20:57:41,170 - WARNING - All retries failed for US31606X3089: 
+Request ID: 562cb915-a89c-48eb-8388-08ed0b5eab13
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: US31606X3089>]
+2025-11-04 20:57:52,396 - WARNING - All retries failed for US31606X2099: 
+Request ID: ef613603-13c0-4b19-b8a6-4f57700fd8fa
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: US31606X2099>]
+2025-11-04 20:58:03,495 - WARNING - All retries failed for US31606X5068: 
+Request ID: ad157e08-9989-4ea0-a2a0-66d1814d8e9c
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: US31606X5068>]
+2025-11-04 20:58:14,646 - WARNING - All retries failed for US3534965997: 
+Request ID: a3f2cd16-d70a-4289-bc68-f129d64e8f15
+Detail: Resource Not Found
+Type: "investment"
+ID(s): [<ISIN: US3534965997>]

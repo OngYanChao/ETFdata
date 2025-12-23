@@ -1,0 +1,116 @@
+
+################################################################################
+# LSEG RIC Format Discovery
+################################################################################
+
+Loading LSEG ETFBASE data...
+Active ETFs: 15,802
+Unique regions: 61
+
+Opening LSEG session...
+✅ Session: workspace
+
+================================================================================
+Discovering RIC format mappings...
+================================================================================
+
+Testing 61 regions...
+Sampling 5 ETFs per region
+
+✅ US   (none)     5/5 (100.0%)
+❌ AE   NONE       0/5 (  0.0%)
+❌ AR   NONE       0/5 (  0.0%)
+❌ AT   NONE       0/2 (  0.0%)
+✅ AU   .AX        5/5 (100.0%)
+✅ BE   .BR        1/1 (100.0%)
+⚠️ BG   (none)     2/5 ( 40.0%)
+❌ BR   NONE       0/5 (  0.0%)
+✅ CA   .TO        5/5 (100.0%)
+✅ CH   .S         5/5 (100.0%)
+❌ CL   NONE       0/2 (  0.0%)
+❌ CN   NONE       0/5 (  0.0%)
+⚠️ CO   (none)     1/4 ( 25.0%)
+✅ DE   .DE        5/5 (100.0%)
+❌ DK   NONE       0/1 (  0.0%)
+❌ EE   NONE       0/1 (  0.0%)
+❌ EG   NONE       0/2 (  0.0%)
+❌ ES   NONE       0/5 (  0.0%)
+❌ FI   NONE       0/1 (  0.0%)
+✅ FR   .PA        5/5 (100.0%)
+✅ GB   .L         4/5 ( 80.0%)
+✅ GR   .AT        1/1 (100.0%)
+❌ HK   NONE       0/5 (  0.0%)
+❌ HR   NONE       0/4 (  0.0%)
+❌ HU   NONE       0/3 (  0.0%)
+❌ ID   NONE       0/5 (  0.0%)
+❌ IE   NONE       0/1 (  0.0%)
+❌ IL   NONE       0/5 (  0.0%)
+❌ IN   NONE       0/5 (  0.0%)
+✅ IS   (none)     1/1 (100.0%)
+❌ IT   NONE       0/5 (  0.0%)
+❌ JP   NONE       0/5 (  0.0%)
+❌ KE   NONE       0/1 (  0.0%)
+❌ KR   NONE       0/5 (  0.0%)
+❌ LK   NONE       0/1 (  0.0%)
+✅ LU   (none)     3/5 ( 60.0%)
+❌ MU   NONE       0/2 (  0.0%)
+❌ MX   NONE       0/5 (  0.0%)
+⚠️ MY   .KL        1/5 ( 20.0%)
+❌ NA   NONE       0/1 (  0.0%)
+❌ NG   NONE       0/5 (  0.0%)
+⚠️ NL   .AS        2/5 ( 40.0%)
+❌ NO   NONE       0/1 (  0.0%)
+❌ NZ   NONE       0/5 (  0.0%)
+⚠️ OM   (none)     1/2 ( 50.0%)
+❌ PE   NONE       0/2 (  0.0%)
+❌ PH   NONE       0/1 (  0.0%)
+⚠️ PK   (none)     1/5 ( 20.0%)
+❌ PL   NONE       0/5 (  0.0%)
+❌ QA   NONE       0/2 (  0.0%)
+⚠️ RO   (none)     1/5 ( 20.0%)
+❌ RU   NONE       0/5 (  0.0%)
+❌ SA   NONE       0/5 (  0.0%)
+❌ SE   NONE       0/5 (  0.0%)
+❌ SG   NONE       0/5 (  0.0%)
+⚠️ SI   (none)     1/3 ( 33.3%)
+⚠️ TH   .BK        1/5 ( 20.0%)
+❌ TR   NONE       0/5 (  0.0%)
+❌ TW   NONE       0/5 (  0.0%)
+✅ VN   .HM        5/5 (100.0%)
+✅ ZA   .J         5/5 (100.0%)
+
+================================================================================
+Discovery Complete
+================================================================================
+
+Successful mappings: 22
+Failed mappings: 39
+
+Output saved to: build/ETF/ric_format_mappings_discovered.csv
+
+================================================================================
+Top 20 regions by ETF count:
+================================================================================
+region prefix_in_data working_suffix  success_rate  tested
+    US                        (none)         100.0       5
+    AE            AE:      NOT FOUND           0.0       5
+    AR            AR:      NOT FOUND           0.0       5
+    AT            AT:      NOT FOUND           0.0       2
+    AU            AU:            .AX         100.0       5
+    BE            BE:            .BR         100.0       1
+    BG            BG:         (none)          40.0       5
+    BR            BR:      NOT FOUND           0.0       5
+    CA            CA:            .TO         100.0       5
+    CH            CH:             .S         100.0       5
+    CL            CL:      NOT FOUND           0.0       2
+    CN            CN:      NOT FOUND           0.0       5
+    CO            CO:         (none)          25.0       4
+    DE            DE:            .DE         100.0       5
+    DK            DK:      NOT FOUND           0.0       1
+    EE            EE:      NOT FOUND           0.0       1
+    EG            EG:      NOT FOUND           0.0       2
+    ES            ES:      NOT FOUND           0.0       5
+    FI            FI:      NOT FOUND           0.0       1
+    FR            FR:            .PA         100.0       5
+
+✅ Session closed

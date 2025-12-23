@@ -1,0 +1,23 @@
+WARNING:pull_morningstar_data_robust:🌐 Connection error (attempt 1/5): MdApiRequestException
+URL: https://datalab.morningstar.com/v1/task/f5a73d0f-c20c-46a7-89a8-7b3da64305da
+Request ID: 10d61d40-a454-42c8-9fe8-72d35270f168
+Detail: HTTPSConnectionPool(host='datalab.morningstar.com', port=443): Max retries exceeded with url: /v1/task/f5a73d0f-c20c-46a7-89a8-7b3da64305da?task_start_time=1762023250 (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x140e80220>: Failed to resolve 'datalab.morningstar.com' ([Errno 8] nodename nor servname provided, or not known)"))
+WARNING:pull_morningstar_data_robust:   Waiting 2.00s before retry...
+WARNING:pull_morningstar_data_robust:🌐 Connection error (attempt 2/5): MdApiRequestException
+URL: https://www.us-api-proxy.morningstar.com/md-api/v1/get_holdings
+Request ID: 9ec8ce79-df77-4078-a792-d4513a2cb2d2
+Detail: HTTPSConnectionPool(host='www.us-api-proxy.morningstar.com', port=443): Max retries exceeded with url: /md-api/v1/get_holdings (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x1473b01c0>: Failed to resolve 'www.us-api-proxy.morningstar.com' ([Errno 8] nodename nor servname provided, or not known)"))
+WARNING:pull_morningstar_data_robust:   Waiting 4.00s before retry...
+WARNING:pull_morningstar_data_robust:🌐 Connection error (attempt 3/5): MdApiRequestException
+URL: https://datalab.morningstar.com/v1/task/13be8cfe-2caf-4ae1-a75a-4d95b483ba8b
+Request ID: 5ab4c1c3-1d8c-49d8-8ae7-f398956ac621
+Detail: HTTPSConnectionPool(host='datalab.morningstar.com', port=443): Max retries exceeded with url: /v1/task/13be8cfe-2caf-4ae1-a75a-4d95b483ba8b?task_start_time=1762024316 (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x140e83400>: Failed to resolve 'datalab.morningstar.com' ([Errno 8] nodename nor servname provided, or not known)"))
+WARNING:pull_morningstar_data_robust:   Waiting 8.00s before retry...
+ERROR:pull_morningstar_data_robust:🔑 Authentication error detected: 
+Task ID: 86535027-dbc8-4c11-816a-910e7969a52e
+Detail: HTTPError('403 Client Error: Forbidden for url: https://us-api-proxy.morningstar.com/files/md-api/a10d4737-37a0-480e-bbd5-777af4588d58?AWSAccessKeyId=ASIAXOLPSSTTJ6KE7ZBZ&Signature=70AlgRozATT%2FZrLKqwvKGZzS30k%3D&x-amz-security-token=FwoGZXIvYXdzEH0aDAIXVu3ZvyszQPFjYyKYBMouwcOZL6TbwJva4jPZiPWPHUl2srcVqGEZwXRIOovr7HBNeN8rCS9CyLK6himPDhr6IIrImmn2e2OE8Zl7PiJiDhJpVyigxK7NncN4CQScyzi9X5D0HLWg1ax3p6cBzPoF9z2kTBCsmyV6jVpLCYKwbS%2BHFKue3GRX5hAcvEWXsJF0sZN6jD275D0J5W%2FOMbLDt%2FZV8%2FJKH50z8JGooYpR2eTuTT3HVnB8Rhgk1MT5e%2F1xFkftRziTRjdo7eVkChjTV27NEch6nBOQAjFWAVwIzoc2FRgDZy%2FnIVYVXrYzikZO7IbxniNUvMjCcNLuBmaU5pOSj8XzSGgXMLivpHBz2koRPjBqkkruxSDWJqTnw0iW4LRwwciuwvHz2ebrCvH8T1tKvCmAnIIjrZ522nJfUnxV3gAV0DmNMI6MX4Vt8KUfHYCntQnLiAWIy7p86ZGa5TDb9jFNcwi9MfiDkemmSNrVFnDaA6GFtOC9NuJ85NRMMrSwPf9g35hv2e7sxNy0ROmjJqjMx85P8BGHf0VA81CVx5ZcWel1m%2Bv160mfuZsGc1h2uC6S4rw4herwrvKqY5aoBmQr6cFkHTN%2Bcklgp2MoMNsWHH%2BI5zSDeWHnD7Q%2Fli%2FNodIXZJr6hxaxpz7i4Wdm8vO%2FVSauhCFA1O4xbgHD4zblh6OIerEhkIK6KKr6VOUmDX3F%2BAPwugnX135%2FAjCXY3QMKMC5mcgGMiiJlFU8sxBolHQs8vzrHma8BTVtLSxfZSMgNymLrP4mnZakMb2Lc%2FU0&Expires=1762024920')
+ERROR:pull_morningstar_data_robust:❌ No token manager configured - cannot refresh token
+ERROR:pull_morningstar_data_robust:🔑 Authentication error detected: 
+Task ID: 96755ab9-63a8-4b2c-9d90-bb95acda6156
+Detail: HTTPError('403 Client Error: Forbidden for url: https://us-api-proxy.morningstar.com/files/md-api/69a3f5aa-c4ec-4258-840b-88ebcf5d2af9?AWSAccessKeyId=ASIAXOLPSSTTMPJEOH7H&Signature=9xiHwRcqmwnal5f7pxG6foJMJ20%3D&x-amz-security-token=FwoGZXIvYXdzEH0aDI3U70qjLNQ7HYVXASKYBBHrRRMQ%2FHu%2FDPRKkcy5vEAq2RRdyMOV7COJHnqqygWYzi%2Bv2OeVpCrbxfEP3in03Q4TfoPaRjUSCffWYE3LrCOObyriSDZG07qDaRZJneq7YzCp2M9MW1ddMVex0t2yU%2F%2FgrkV0rNmkzrRvT8iYi%2BOzv0NhcMrPslQmURwTRIdTPIb3clNp87Ppqugzl3FNWshUBxd7%2FwSadmXXVNftcwRj7RKdAGGMvQ9fGrAH%2FP6DNr45qGiFQGRfLkLGfQkLJ0YlRA%2BDqYMDEfQOM39KL6vqy%2BpsAUlWakP4pqOHeMCytjgvjUZtpOHrZ4q0ujJtuTj%2FXCT6Exx0GRnNBHsjs3eU8vcQOc3fuCbLF3BvZmJNG3sg8HWumLQDhomsvfgza0pHRjU06be0xMxdFZxg3v%2FWK8PNQQrZW7oYx2YWW7zpzb%2B4ntk2wtxkBIa457BgWWpW5M2LVyPQ8R7ZlkiwwnI0Oj3T88DHHCGdB5g%2F7BBgWE5h3612%2FEyzA3AgqEzoa%2BTZ8UgqMxM3IfCRA%2Bkbs39NBrUxpHAsuVihGnQTeqq4jg%2BJQEXCktRFUOhxw%2BvYjvrWwX8AWNqVN9z%2BM2aNsApAZRO0RYLHDEFclkqNhg1BHXqHo51JXFkuuK22LptvjLU1wJuqVj63VzIqsy0RPOzAyj8yo938FeN5QDkFvwqRCaSYVP388WTixNJfW9TnbfbYZrPDM22CKMXLmcgGMijMXFLH8fyiN2Vc78JYY85A439La4QviREpC9SzfomHjw6oXvpJucBu&Expires=1762027172')
+ERROR:pull_morningstar_data_robust:❌ No token manager configured - cannot refresh token

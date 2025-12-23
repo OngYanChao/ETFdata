@@ -1,0 +1,12 @@
+
+################################################################################
+# LSEG ETF Monthly Returns Pull via Morningstar
+################################################################################
+
+Loading Morningstar token...
+Traceback (most recent call last):
+  File "/Users/bencharoenwong/Library/CloudStorage/Dropbox/China-MF_salary_cap/git_ben/pull_etf_returns_from_lseg_isins.py", line 236, in <module>
+    main()
+  File "/Users/bencharoenwong/Library/CloudStorage/Dropbox/China-MF_salary_cap/git_ben/pull_etf_returns_from_lseg_isins.py", line 93, in main
+    md.direct.set_access_token(token)
+AttributeError: module 'morningstar_data.direct' has no attribute 'set_access_token'

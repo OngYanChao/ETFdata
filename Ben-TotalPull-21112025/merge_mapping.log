@@ -1,0 +1,46 @@
+2025-11-04 20:58:14,687 - INFO - ================================================================================
+2025-11-04 20:58:14,687 - INFO - CREATING FINAL CLEAN MAPPING
+2025-11-04 20:58:14,687 - INFO - ================================================================================
+2025-11-04 20:58:14,688 - INFO - 
+Loading original mapping: build/ETF/lseg_isin_to_morningstar_secid.csv
+2025-11-04 20:58:14,713 - INFO -   Original mappings: 7,910
+2025-11-04 20:58:14,713 - INFO - 
+⚠️  No retry results found at build/ETF/retry_found_mappings.csv
+2025-11-04 20:58:14,713 - INFO - Using original mapping only
+2025-11-04 20:58:14,732 - INFO - 
+✅ Saved final mapping to: build/ETF/lseg_isin_to_morningstar_secid_final.csv
+2025-11-04 20:58:14,732 - INFO - Total mapped ISINs: 7,910
+2025-11-04 20:58:14,732 - INFO - Total input ISINs: 8,091
+2025-11-04 20:58:14,732 - INFO - Coverage: 97.76%
+2025-11-04 20:58:14,732 - INFO - 
+By region:
+2025-11-04 20:58:14,734 - INFO -   US: 3,331
+2025-11-04 20:58:14,734 - INFO -   DE: 1,243
+2025-11-04 20:58:14,734 - INFO -   CA: 1,197
+2025-11-04 20:58:14,734 - INFO -   GB: 1,001
+2025-11-04 20:58:14,734 - INFO -   CH: 425
+2025-11-04 20:58:14,734 - INFO -   AU: 397
+2025-11-04 20:58:14,734 - INFO -   FR: 194
+2025-11-04 20:58:14,734 - INFO -   ZA: 115
+2025-11-04 20:58:14,734 - INFO -   VN: 5
+2025-11-04 20:58:14,734 - INFO -   BE: 1
+2025-11-04 20:58:14,736 - INFO - 
+Unique SecIds: 7,897
+2025-11-04 20:58:14,737 - INFO - Unique FundIds: 6,759
+2025-11-04 20:58:14,737 - INFO - 
+================================================================================
+2025-11-04 20:58:14,737 - INFO - UNMAPPED ISINs SUMMARY
+2025-11-04 20:58:14,737 - INFO - ================================================================================
+2025-11-04 20:58:14,737 - INFO - 
+Total unmapped: 181 (2.24%)
+2025-11-04 20:58:14,737 - INFO - 
+================================================================================
+2025-11-04 20:58:14,737 - INFO - CLEANUP
+2025-11-04 20:58:14,737 - INFO - ================================================================================
+2025-11-04 20:58:14,737 - INFO - 
+Intermediate files to remove:
+2025-11-04 20:58:14,738 - INFO -   ✅ Removed: build/ETF/failed_isins_for_retry.csv
+2025-11-04 20:58:14,738 - INFO -   ⚠️  Not found: build/ETF/retry_found_mappings.csv
+2025-11-04 20:58:14,738 - INFO -   ⚠️  Not found: build/ETF/lseg_isin_to_morningstar_secid_complete.csv
+2025-11-04 20:58:14,738 - INFO - 
+✅ Final mapping ready at: build/ETF/lseg_isin_to_morningstar_secid_final.csv
