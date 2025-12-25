@@ -4,9 +4,12 @@ from sqlalchemy import create_engine, text
 import pandas as pd
 
 # Load environment variables
+# load_dotenv() reads variables from a .env file and sets them in os.environ
+# os.environ in Python is a mapping object that represents the user’s OS environmental variables. It returns a dictionary having the user’s environmental variable as key and their values as value.
 load_dotenv()
 
 # Get connection parameters
+# os.getenv() retrieve the value of an environment variable as a string. It is a safe method for accessing environment variables because it returns None (or a specified default value) if the variable does not exist, rather than raising a KeyError. 
 account = os.getenv("SNOWFLAKE_ACCOUNT")
 user = os.getenv("SNOWFLAKE_USER")
 database = os.getenv("SNOWFLAKE_DATABASE")
