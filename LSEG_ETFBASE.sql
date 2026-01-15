@@ -1,15 +1,47 @@
+/*
+This file reads from existing tables from the snowflake database, and creates new tables based on the data there
+This file is ran elsewhere manually, and the new tables already exist in the database. This file is just for viewing
+
+Tables in the snowflake database:
+
+  1. lseg_qa.dbo.DS2CtryQtInfo (lines 13-14)
+    - Contains ETF metadata with ticker symbols
+  2. lseg_qa.dbo.vw_SecurityMappingX (lines 51-54)
+    - Maps ETF info codes to security codes
+  3. COREDATABASE.JARVIS.LSEG_SECURITYMASTER (line 55)
+    - Contains security master data (ID, Name)
+  4. lseg_qa.dbo.vw_ds2totalreturn (line 101)
+    - Daily total return data
+  5. lseg_qa.dbo.vw_ds2pricing (line 104)
+    - Daily pricing data (OHLC, volume)
+  6. lseg_qa.dbo.vw_ds2mktcap (line 109)
+    - Market cap and shares outstanding
+
+Creates the LSEG_ETFBASE and the LSEG_ETF_DAILY tables
+The two tables are stored in the snowflake database COREDATABASE, under the JARVIS schema
+
+You can query them with:
+  SELECT * FROM COREDATABASE.JARVIS.LSEG_ETFBASE;
+  SELECT * FROM COREDATABASE.JARVIS.LSEG_ETF_DAILY
+*/
+
 CREATE OR REPLACE TABLE COREDATABASE.JARVIS.LSEG_ETFBASE AS
 WITH cleaned_symbols AS (
     SELECT 
         CQI.*,
-        -- Extract clean symbol once
+        -- CQI is used as an alias for the table, lseg_qa.dbo.DS2CtryQtInfo
+        --  .* selects all existing columns from that table. The comma after it means "and also add these additional columns..."
+        -- Extract clean symbol once 
         CASE 
             WHEN CHARINDEX(':', CQI.DSMNEM) > 0 THEN 
+            -- checking if the field DSMNEM contains a colon 
                 SUBSTRING(CQI.DSMNEM, CHARINDEX(':', CQI.DSMNEM) + 1, LEN(CQI.DSMNEM))
+                -- extracting everything in the string after the colon
             WHEN CHARINDEX('@', CQI.DSMNEM) > 0 THEN 
                 SUBSTRING(CQI.DSMNEM, CHARINDEX('@', CQI.DSMNEM) + 1, LEN(CQI.DSMNEM))
             ELSE CQI.DSMNEM
         END AS clean_symbol
+        -- if colon or @ not found, use the original value
     FROM lseg_qa.dbo.DS2CtryQtInfo CQI
     WHERE CQI.TypeCode = 'ET'
         AND CQI.ISPRIMQT = 1
